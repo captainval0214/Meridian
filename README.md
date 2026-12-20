@@ -1,5 +1,7 @@
 # Meridian Analytics
 
+**[Live Demo](https://meridian-analytics-hwne.onrender.com/)**
+
 Meridian is a portfolio sales analytics studio built with FastAPI, Python, SQLite, Jinja, Bootstrap, CSS and JavaScript. It explores 2,160 synthetic orders through a responsive, multi-page dashboard.
 
 ## Screenshots
