@@ -1,0 +1,2161 @@
+id,day,region,category,revenue,units
+1,2026-06-01,North America,Electronics,151.04,1
+2,2026-06-01,Asia Pacific,Electronics,280.99,2
+3,2026-06-01,Latin America,Apparel,60.1,1
+4,2026-06-01,Europe,Electronics,284.39,3
+5,2026-06-01,Europe,Home,92.87,1
+6,2026-06-01,Latin America,Electronics,273.44,3
+7,2026-06-01,Latin America,Apparel,172.08,5
+8,2026-06-01,Asia Pacific,Apparel,49.63,1
+9,2026-06-01,Asia Pacific,Accessories,42.34,1
+10,2026-06-01,Latin America,Accessories,190.33,4
+11,2026-06-01,North America,Apparel,109.21,2
+12,2026-06-01,Europe,Electronics,90.79,1
+13,2026-06-02,Latin America,Electronics,750.94,5
+14,2026-06-02,Asia Pacific,Apparel,168.72,3
+15,2026-06-02,North America,Accessories,73.64,1
+16,2026-06-02,Europe,Accessories,185.88,2
+17,2026-06-02,North America,Electronics,1027.34,4
+18,2026-06-02,Europe,Electronics,540.68,3
+19,2026-06-02,Asia Pacific,Apparel,55.1,2
+20,2026-06-02,Latin America,Apparel,336.8,5
+21,2026-06-02,Latin America,Electronics,473.22,5
+22,2026-06-02,Latin America,Home,145.53,2
+23,2026-06-02,Asia Pacific,Home,367.85,5
+24,2026-06-02,Asia Pacific,Apparel,61.77,1
+25,2026-06-03,Europe,Apparel,74.63,2
+26,2026-06-03,Europe,Apparel,157.0,4
+27,2026-06-03,North America,Home,186.57,1
+28,2026-06-03,North America,Apparel,177.5,4
+29,2026-06-03,Europe,Electronics,543.28,4
+30,2026-06-03,North America,Electronics,465.61,4
+31,2026-06-03,North America,Accessories,201.1,3
+32,2026-06-03,Latin America,Apparel,103.47,3
+33,2026-06-03,North America,Home,168.0,1
+34,2026-06-03,Europe,Accessories,86.02,1
+35,2026-06-03,Latin America,Electronics,413.13,5
+36,2026-06-03,Europe,Accessories,339.63,4
+37,2026-06-04,Europe,Accessories,315.08,3
+38,2026-06-04,North America,Accessories,309.93,4
+39,2026-06-04,Asia Pacific,Accessories,229.21,5
+40,2026-06-04,North America,Electronics,226.48,1
+41,2026-06-04,Asia Pacific,Apparel,255.4,5
+42,2026-06-04,North America,Apparel,87.68,1
+43,2026-06-04,Europe,Apparel,371.4,4
+44,2026-06-04,North America,Electronics,808.08,5
+45,2026-06-04,Latin America,Apparel,154.02,3
+46,2026-06-04,Asia Pacific,Electronics,334.38,3
+47,2026-06-04,Europe,Electronics,209.67,1
+48,2026-06-04,Asia Pacific,Accessories,366.12,4
+49,2026-06-05,Asia Pacific,Home,132.84,2
+50,2026-06-05,Europe,Electronics,468.88,4
+51,2026-06-05,Latin America,Accessories,237.9,3
+52,2026-06-05,Latin America,Accessories,211.44,3
+53,2026-06-05,North America,Electronics,572.02,3
+54,2026-06-05,North America,Electronics,577.19,3
+55,2026-06-05,Latin America,Electronics,447.97,4
+56,2026-06-05,North America,Home,67.25,1
+57,2026-06-05,Asia Pacific,Apparel,106.85,3
+58,2026-06-05,Europe,Electronics,728.97,5
+59,2026-06-05,Latin America,Home,184.37,3
+60,2026-06-05,Europe,Electronics,222.02,1
+61,2026-06-06,Asia Pacific,Apparel,184.65,3
+62,2026-06-06,North America,Electronics,179.58,2
+63,2026-06-06,North America,Accessories,356.62,3
+64,2026-06-06,Asia Pacific,Electronics,305.83,5
+65,2026-06-06,Asia Pacific,Apparel,75.69,1
+66,2026-06-06,North America,Accessories,497.88,5
+67,2026-06-06,Latin America,Home,102.07,1
+68,2026-06-06,Latin America,Accessories,43.14,1
+69,2026-06-06,Europe,Electronics,303.01,3
+70,2026-06-06,Europe,Electronics,897.97,5
+71,2026-06-06,Latin America,Electronics,89.98,1
+72,2026-06-06,Asia Pacific,Home,48.81,1
+73,2026-06-07,North America,Apparel,139.63,2
+74,2026-06-07,North America,Home,163.81,1
+75,2026-06-07,Asia Pacific,Accessories,298.05,3
+76,2026-06-07,Asia Pacific,Apparel,308.33,5
+77,2026-06-07,Latin America,Apparel,179.81,4
+78,2026-06-07,Asia Pacific,Accessories,196.64,4
+79,2026-06-07,Latin America,Accessories,78.11,2
+80,2026-06-07,Europe,Accessories,53.84,1
+81,2026-06-07,Latin America,Home,157.67,3
+82,2026-06-07,North America,Electronics,1171.19,5
+83,2026-06-07,Asia Pacific,Accessories,226.19,4
+84,2026-06-07,Latin America,Accessories,135.0,2
+85,2026-06-08,Europe,Accessories,473.08,5
+86,2026-06-08,Latin America,Home,81.53,2
+87,2026-06-08,Asia Pacific,Electronics,99.81,1
+88,2026-06-08,Asia Pacific,Apparel,227.17,5
+89,2026-06-08,North America,Apparel,72.45,1
+90,2026-06-08,Europe,Apparel,344.22,5
+91,2026-06-08,North America,Electronics,326.64,2
+92,2026-06-08,Asia Pacific,Electronics,151.35,1
+93,2026-06-08,Latin America,Apparel,351.9,5
+94,2026-06-08,North America,Apparel,378.41,5
+95,2026-06-08,North America,Home,187.39,1
+96,2026-06-08,North America,Home,454.38,3
+97,2026-06-09,Europe,Home,159.44,3
+98,2026-06-09,Asia Pacific,Home,241.06,2
+99,2026-06-09,Europe,Electronics,74.42,1
+100,2026-06-09,Europe,Apparel,154.8,2
+101,2026-06-09,North America,Home,343.17,3
+102,2026-06-09,Europe,Electronics,191.25,1
+103,2026-06-09,Europe,Home,418.74,4
+104,2026-06-09,North America,Accessories,600.79,4
+105,2026-06-09,Europe,Home,138.17,1
+106,2026-06-09,North America,Apparel,59.38,1
+107,2026-06-09,Europe,Home,478.08,4
+108,2026-06-09,North America,Home,426.11,3
+109,2026-06-10,Latin America,Home,189.17,3
+110,2026-06-10,Latin America,Apparel,100.06,2
+111,2026-06-10,North America,Accessories,496.67,5
+112,2026-06-10,Latin America,Accessories,81.69,2
+113,2026-06-10,Latin America,Apparel,139.77,3
+114,2026-06-10,North America,Accessories,198.88,3
+115,2026-06-10,North America,Apparel,287.52,4
+116,2026-06-10,Latin America,Apparel,27.79,1
+117,2026-06-10,Asia Pacific,Apparel,206.55,3
+118,2026-06-10,Latin America,Accessories,118.99,3
+119,2026-06-10,Latin America,Electronics,587.75,5
+120,2026-06-10,North America,Accessories,346.85,3
+121,2026-06-11,Asia Pacific,Home,81.79,1
+122,2026-06-11,Europe,Home,242.62,2
+123,2026-06-11,Latin America,Electronics,781.75,5
+124,2026-06-11,Latin America,Apparel,51.55,1
+125,2026-06-11,Asia Pacific,Home,321.26,5
+126,2026-06-11,Latin America,Home,263.76,5
+127,2026-06-11,Asia Pacific,Electronics,257.42,4
+128,2026-06-11,Latin America,Apparel,208.41,4
+129,2026-06-11,North America,Accessories,108.9,1
+130,2026-06-11,North America,Accessories,239.51,2
+131,2026-06-11,Europe,Accessories,104.83,2
+132,2026-06-11,Europe,Home,591.73,4
+133,2026-06-12,Latin America,Electronics,109.67,1
+134,2026-06-12,North America,Apparel,167.12,2
+135,2026-06-12,Europe,Apparel,153.19,3
+136,2026-06-12,Europe,Accessories,35.89,1
+137,2026-06-12,North America,Home,657.15,5
+138,2026-06-12,Asia Pacific,Electronics,750.72,5
+139,2026-06-12,Asia Pacific,Home,577.14,5
+140,2026-06-12,North America,Home,820.79,5
+141,2026-06-12,Asia Pacific,Electronics,555.37,3
+142,2026-06-12,Europe,Electronics,625.38,5
+143,2026-06-12,Europe,Electronics,313.0,3
+144,2026-06-12,Asia Pacific,Accessories,242.9,5
+145,2026-06-13,Asia Pacific,Home,523.88,5
+146,2026-06-13,Asia Pacific,Electronics,69.5,1
+147,2026-06-13,Europe,Electronics,409.62,5
+148,2026-06-13,Europe,Home,747.91,5
+149,2026-06-13,North America,Apparel,98.82,2
+150,2026-06-13,Europe,Electronics,558.88,5
+151,2026-06-13,Latin America,Accessories,198.57,4
+152,2026-06-13,North America,Accessories,195.75,2
+153,2026-06-13,Asia Pacific,Home,140.46,3
+154,2026-06-13,Asia Pacific,Electronics,406.47,2
+155,2026-06-13,Europe,Home,339.87,5
+156,2026-06-13,North America,Home,937.51,5
+157,2026-06-14,Europe,Apparel,69.15,1
+158,2026-06-14,Latin America,Home,482.89,5
+159,2026-06-14,Asia Pacific,Accessories,140.34,4
+160,2026-06-14,Europe,Electronics,814.16,4
+161,2026-06-14,North America,Accessories,106.77,1
+162,2026-06-14,Europe,Accessories,292.81,5
+163,2026-06-14,Asia Pacific,Home,278.05,3
+164,2026-06-14,Europe,Accessories,259.66,3
+165,2026-06-14,Europe,Electronics,153.48,1
+166,2026-06-14,Latin America,Electronics,115.68,1
+167,2026-06-14,Asia Pacific,Home,96.03,1
+168,2026-06-14,Latin America,Accessories,208.57,4
+169,2026-06-15,Europe,Electronics,144.21,1
+170,2026-06-15,Asia Pacific,Accessories,508.34,5
+171,2026-06-15,North America,Home,463.72,4
+172,2026-06-15,Latin America,Accessories,143.06,2
+173,2026-06-15,North America,Accessories,261.12,3
+174,2026-06-15,Asia Pacific,Accessories,223.14,3
+175,2026-06-15,Asia Pacific,Apparel,133.68,2
+176,2026-06-15,North America,Accessories,73.12,1
+177,2026-06-15,Europe,Electronics,214.74,1
+178,2026-06-15,Europe,Apparel,98.97,1
+179,2026-06-15,North America,Accessories,211.73,3
+180,2026-06-15,Asia Pacific,Electronics,124.12,1
+181,2026-06-16,Europe,Home,267.9,4
+182,2026-06-16,North America,Home,413.08,4
+183,2026-06-16,Asia Pacific,Home,303.57,5
+184,2026-06-16,Latin America,Electronics,449.29,3
+185,2026-06-16,Asia Pacific,Accessories,169.96,3
+186,2026-06-16,Europe,Electronics,577.01,4
+187,2026-06-16,Europe,Home,365.89,5
+188,2026-06-16,Asia Pacific,Home,643.42,5
+189,2026-06-16,North America,Electronics,144.61,1
+190,2026-06-16,Asia Pacific,Electronics,178.71,1
+191,2026-06-16,Europe,Accessories,244.86,4
+192,2026-06-16,North America,Home,819.32,5
+193,2026-06-17,Asia Pacific,Electronics,287.22,2
+194,2026-06-17,North America,Apparel,47.06,1
+195,2026-06-17,Latin America,Home,51.43,1
+196,2026-06-17,North America,Apparel,403.64,5
+197,2026-06-17,North America,Apparel,116.87,2
+198,2026-06-17,Asia Pacific,Electronics,1002.84,5
+199,2026-06-17,Latin America,Accessories,188.86,3
+200,2026-06-17,Latin America,Electronics,593.31,5
+201,2026-06-17,Latin America,Electronics,256.21,2
+202,2026-06-17,Latin America,Accessories,325.84,4
+203,2026-06-17,Latin America,Electronics,251.5,5
+204,2026-06-17,Latin America,Apparel,72.43,2
+205,2026-06-18,Latin America,Electronics,353.75,4
+206,2026-06-18,North America,Accessories,178.96,3
+207,2026-06-18,North America,Home,268.8,3
+208,2026-06-18,Latin America,Apparel,172.84,5
+209,2026-06-18,North America,Apparel,126.1,1
+210,2026-06-18,North America,Home,487.63,3
+211,2026-06-18,North America,Accessories,529.66,4
+212,2026-06-18,Latin America,Accessories,97.69,2
+213,2026-06-18,Latin America,Home,480.32,4
+214,2026-06-18,Europe,Accessories,110.37,1
+215,2026-06-18,Latin America,Apparel,293.97,5
+216,2026-06-18,Latin America,Home,69.49,2
+217,2026-06-19,Asia Pacific,Home,204.2,3
+218,2026-06-19,North America,Electronics,410.7,3
+219,2026-06-19,Europe,Apparel,73.84,1
+220,2026-06-19,Europe,Accessories,199.74,2
+221,2026-06-19,North America,Accessories,170.36,3
+222,2026-06-19,Asia Pacific,Home,255.13,2
+223,2026-06-19,Europe,Electronics,901.68,5
+224,2026-06-19,Latin America,Accessories,41.33,1
+225,2026-06-19,Latin America,Home,47.08,1
+226,2026-06-19,North America,Electronics,868.07,3
+227,2026-06-19,Europe,Apparel,124.79,3
+228,2026-06-19,Europe,Electronics,497.39,3
+229,2026-06-20,Latin America,Home,70.13,2
+230,2026-06-20,Latin America,Accessories,125.56,2
+231,2026-06-20,Asia Pacific,Apparel,324.21,4
+232,2026-06-20,Europe,Electronics,150.72,2
+233,2026-06-20,Asia Pacific,Apparel,174.4,2
+234,2026-06-20,Latin America,Home,302.29,3
+235,2026-06-20,Asia Pacific,Apparel,130.18,4
+236,2026-06-20,Latin America,Apparel,358.08,5
+237,2026-06-20,Europe,Accessories,114.57,3
+238,2026-06-20,Europe,Apparel,196.4,2
+239,2026-06-20,North America,Apparel,89.97,2
+240,2026-06-20,North America,Electronics,180.08,1
+241,2026-06-21,Asia Pacific,Electronics,345.44,3
+242,2026-06-21,North America,Electronics,344.78,2
+243,2026-06-21,North America,Home,711.58,4
+244,2026-06-21,Latin America,Apparel,166.02,4
+245,2026-06-21,Europe,Electronics,431.37,3
+246,2026-06-21,Asia Pacific,Home,279.94,4
+247,2026-06-21,Asia Pacific,Electronics,181.76,2
+248,2026-06-21,Asia Pacific,Home,504.58,4
+249,2026-06-21,Asia Pacific,Electronics,200.04,2
+250,2026-06-21,Latin America,Apparel,220.27,3
+251,2026-06-21,Europe,Accessories,117.78,3
+252,2026-06-21,Latin America,Accessories,231.65,4
+253,2026-06-22,Europe,Home,547.42,4
+254,2026-06-22,Asia Pacific,Electronics,151.18,2
+255,2026-06-22,North America,Home,303.18,5
+256,2026-06-22,Asia Pacific,Home,45.71,1
+257,2026-06-22,Latin America,Home,210.43,2
+258,2026-06-22,Latin America,Accessories,129.6,2
+259,2026-06-22,Asia Pacific,Home,546.73,5
+260,2026-06-22,Latin America,Home,220.32,3
+261,2026-06-22,North America,Accessories,258.21,3
+262,2026-06-22,North America,Apparel,579.46,5
+263,2026-06-22,Latin America,Electronics,378.51,3
+264,2026-06-22,Asia Pacific,Apparel,339.76,4
+265,2026-06-23,North America,Home,173.88,1
+266,2026-06-23,Asia Pacific,Electronics,273.56,2
+267,2026-06-23,Latin America,Electronics,291.7,3
+268,2026-06-23,North America,Home,893.69,5
+269,2026-06-23,Asia Pacific,Accessories,342.51,5
+270,2026-06-23,Latin America,Accessories,319.9,4
+271,2026-06-23,Europe,Apparel,91.42,1
+272,2026-06-23,Asia Pacific,Home,411.87,3
+273,2026-06-23,Latin America,Apparel,224.54,4
+274,2026-06-23,North America,Home,463.31,3
+275,2026-06-23,Asia Pacific,Home,475.22,5
+276,2026-06-23,North America,Accessories,126.17,1
+277,2026-06-24,Europe,Home,238.43,2
+278,2026-06-24,Latin America,Accessories,268.99,3
+279,2026-06-24,North America,Home,469.17,5
+280,2026-06-24,Latin America,Home,202.9,2
+281,2026-06-24,Europe,Home,258.88,4
+282,2026-06-24,Latin America,Apparel,195.51,3
+283,2026-06-24,Latin America,Apparel,97.31,4
+284,2026-06-24,Latin America,Electronics,872.97,5
+285,2026-06-24,Europe,Apparel,234.12,5
+286,2026-06-24,Asia Pacific,Apparel,131.4,3
+287,2026-06-24,North America,Accessories,234.35,3
+288,2026-06-24,Europe,Home,314.75,2
+289,2026-06-25,Asia Pacific,Accessories,291.08,3
+290,2026-06-25,Latin America,Accessories,238.94,4
+291,2026-06-25,Latin America,Electronics,263.26,3
+292,2026-06-25,North America,Home,374.05,4
+293,2026-06-25,North America,Electronics,426.87,4
+294,2026-06-25,North America,Electronics,134.44,1
+295,2026-06-25,Asia Pacific,Electronics,272.59,2
+296,2026-06-25,North America,Accessories,111.4,1
+297,2026-06-25,North America,Apparel,354.55,4
+298,2026-06-25,North America,Electronics,989.87,4
+299,2026-06-25,North America,Home,186.45,1
+300,2026-06-25,Asia Pacific,Accessories,35.36,1
+301,2026-06-26,Europe,Apparel,43.24,1
+302,2026-06-26,Latin America,Accessories,147.71,2
+303,2026-06-26,Latin America,Electronics,665.96,4
+304,2026-06-26,Latin America,Electronics,416.57,5
+305,2026-06-26,North America,Apparel,117.83,3
+306,2026-06-26,North America,Home,281.3,2
+307,2026-06-26,Asia Pacific,Home,293.66,2
+308,2026-06-26,Europe,Accessories,92.51,2
+309,2026-06-26,North America,Apparel,173.59,2
+310,2026-06-26,Latin America,Electronics,192.71,3
+311,2026-06-26,Latin America,Electronics,406.13,5
+312,2026-06-26,Asia Pacific,Electronics,816.98,5
+313,2026-06-27,Asia Pacific,Accessories,129.53,3
+314,2026-06-27,North America,Accessories,66.11,1
+315,2026-06-27,Latin America,Apparel,46.71,1
+316,2026-06-27,Asia Pacific,Home,532.84,4
+317,2026-06-27,North America,Electronics,1112.84,4
+318,2026-06-27,Asia Pacific,Home,76.66,1
+319,2026-06-27,Europe,Electronics,486.39,3
+320,2026-06-27,North America,Apparel,51.53,1
+321,2026-06-27,Europe,Home,450.85,3
+322,2026-06-27,Latin America,Accessories,133.54,2
+323,2026-06-27,North America,Apparel,228.3,4
+324,2026-06-27,North America,Electronics,306.69,1
+325,2026-06-28,North America,Accessories,79.4,1
+326,2026-06-28,Europe,Home,835.9,5
+327,2026-06-28,Latin America,Accessories,177.84,5
+328,2026-06-28,North America,Electronics,728.58,5
+329,2026-06-28,Asia Pacific,Accessories,327.0,3
+330,2026-06-28,Latin America,Apparel,139.25,5
+331,2026-06-28,Asia Pacific,Electronics,810.8,4
+332,2026-06-28,Asia Pacific,Apparel,153.56,3
+333,2026-06-28,North America,Home,324.66,3
+334,2026-06-28,North America,Home,432.14,3
+335,2026-06-28,Europe,Home,267.24,2
+336,2026-06-28,Latin America,Apparel,58.11,2
+337,2026-06-29,North America,Electronics,1255.5,5
+338,2026-06-29,Asia Pacific,Home,213.39,2
+339,2026-06-29,Asia Pacific,Accessories,32.33,1
+340,2026-06-29,Asia Pacific,Accessories,244.59,3
+341,2026-06-29,Europe,Home,391.69,4
+342,2026-06-29,North America,Apparel,181.05,4
+343,2026-06-29,Asia Pacific,Apparel,56.67,2
+344,2026-06-29,Latin America,Accessories,185.33,4
+345,2026-06-29,Asia Pacific,Accessories,223.42,4
+346,2026-06-29,Europe,Electronics,877.11,4
+347,2026-06-29,Asia Pacific,Electronics,200.31,1
+348,2026-06-29,Latin America,Apparel,62.68,2
+349,2026-06-30,Europe,Accessories,190.53,2
+350,2026-06-30,Latin America,Accessories,155.29,4
+351,2026-06-30,Europe,Apparel,431.54,5
+352,2026-06-30,Asia Pacific,Accessories,85.81,1
+353,2026-06-30,North America,Apparel,379.73,4
+354,2026-06-30,Europe,Home,203.99,3
+355,2026-06-30,North America,Accessories,290.18,5
+356,2026-06-30,Asia Pacific,Electronics,421.96,2
+357,2026-06-30,North America,Electronics,226.76,2
+358,2026-06-30,North America,Electronics,484.46,3
+359,2026-06-30,Europe,Apparel,192.37,4
+360,2026-06-30,Latin America,Apparel,105.2,4
+361,2026-07-01,Asia Pacific,Apparel,75.89,1
+362,2026-07-01,Asia Pacific,Apparel,167.03,3
+363,2026-07-01,Europe,Home,246.43,2
+364,2026-07-01,Europe,Home,500.26,5
+365,2026-07-01,Asia Pacific,Apparel,40.23,1
+366,2026-07-01,Asia Pacific,Home,343.41,3
+367,2026-07-01,North America,Electronics,812.63,5
+368,2026-07-01,North America,Apparel,448.84,4
+369,2026-07-01,Europe,Home,275.78,2
+370,2026-07-01,Europe,Home,568.31,5
+371,2026-07-01,Asia Pacific,Accessories,237.17,3
+372,2026-07-01,Asia Pacific,Apparel,92.91,2
+373,2026-07-02,Europe,Accessories,86.46,1
+374,2026-07-02,North America,Electronics,918.12,3
+375,2026-07-02,Europe,Electronics,486.95,5
+376,2026-07-02,North America,Accessories,377.42,4
+377,2026-07-02,Asia Pacific,Electronics,370.28,5
+378,2026-07-02,Europe,Accessories,395.59,4
+379,2026-07-02,Latin America,Apparel,121.43,2
+380,2026-07-02,Asia Pacific,Electronics,116.48,1
+381,2026-07-02,Latin America,Electronics,152.99,1
+382,2026-07-02,Europe,Accessories,109.8,1
+383,2026-07-02,North America,Electronics,355.68,2
+384,2026-07-02,Asia Pacific,Electronics,186.86,1
+385,2026-07-03,North America,Electronics,143.64,1
+386,2026-07-03,Latin America,Apparel,170.99,5
+387,2026-07-03,Asia Pacific,Home,326.21,3
+388,2026-07-03,Asia Pacific,Home,541.49,4
+389,2026-07-03,Europe,Apparel,273.95,5
+390,2026-07-03,Asia Pacific,Home,126.8,1
+391,2026-07-03,Asia Pacific,Apparel,26.87,1
+392,2026-07-03,North America,Apparel,267.72,5
+393,2026-07-03,Asia Pacific,Home,690.43,5
+394,2026-07-03,North America,Home,156.69,1
+395,2026-07-03,Europe,Electronics,237.47,1
+396,2026-07-03,Latin America,Home,77.75,1
+397,2026-07-04,Asia Pacific,Accessories,99.39,2
+398,2026-07-04,Europe,Accessories,453.4,4
+399,2026-07-04,Europe,Electronics,743.92,5
+400,2026-07-04,North America,Home,388.44,4
+401,2026-07-04,North America,Home,136.44,2
+402,2026-07-04,North America,Accessories,444.12,5
+403,2026-07-04,Europe,Electronics,991.21,4
+404,2026-07-04,Europe,Electronics,189.53,1
+405,2026-07-04,Latin America,Electronics,637.7,4
+406,2026-07-04,North America,Electronics,392.3,2
+407,2026-07-04,Asia Pacific,Accessories,197.6,5
+408,2026-07-04,Latin America,Accessories,39.86,1
+409,2026-07-05,Europe,Apparel,121.82,2
+410,2026-07-05,Europe,Apparel,202.26,3
+411,2026-07-05,Asia Pacific,Electronics,688.28,4
+412,2026-07-05,North America,Apparel,123.93,3
+413,2026-07-05,North America,Home,534.68,4
+414,2026-07-05,North America,Electronics,696.06,5
+415,2026-07-05,Asia Pacific,Electronics,63.81,1
+416,2026-07-05,Latin America,Electronics,94.63,1
+417,2026-07-05,North America,Home,322.29,2
+418,2026-07-05,Europe,Accessories,382.79,3
+419,2026-07-05,Europe,Electronics,362.22,2
+420,2026-07-05,North America,Home,408.63,3
+421,2026-07-06,Europe,Accessories,39.75,1
+422,2026-07-06,Latin America,Home,276.13,5
+423,2026-07-06,Latin America,Home,240.6,3
+424,2026-07-06,North America,Home,314.44,2
+425,2026-07-06,Europe,Apparel,244.98,5
+426,2026-07-06,Asia Pacific,Apparel,266.5,3
+427,2026-07-06,North America,Electronics,265.43,1
+428,2026-07-06,North America,Electronics,571.42,5
+429,2026-07-06,North America,Accessories,98.28,1
+430,2026-07-06,Latin America,Home,340.5,4
+431,2026-07-06,Asia Pacific,Home,137.73,1
+432,2026-07-06,Europe,Electronics,281.42,2
+433,2026-07-07,Europe,Home,827.37,5
+434,2026-07-07,Latin America,Apparel,236.36,4
+435,2026-07-07,Latin America,Electronics,139.3,2
+436,2026-07-07,North America,Accessories,157.76,1
+437,2026-07-07,Asia Pacific,Electronics,595.24,3
+438,2026-07-07,North America,Electronics,190.82,1
+439,2026-07-07,Asia Pacific,Accessories,257.97,3
+440,2026-07-07,Europe,Apparel,74.18,2
+441,2026-07-07,Latin America,Apparel,261.38,5
+442,2026-07-07,Latin America,Accessories,40.13,1
+443,2026-07-07,Latin America,Apparel,191.61,3
+444,2026-07-07,Europe,Electronics,699.54,3
+445,2026-07-08,Europe,Apparel,301.82,3
+446,2026-07-08,Europe,Home,521.1,3
+447,2026-07-08,Latin America,Electronics,314.76,3
+448,2026-07-08,Asia Pacific,Accessories,86.04,1
+449,2026-07-08,Latin America,Accessories,227.76,4
+450,2026-07-08,Asia Pacific,Electronics,335.52,2
+451,2026-07-08,North America,Electronics,531.65,4
+452,2026-07-08,Europe,Accessories,83.01,1
+453,2026-07-08,Europe,Apparel,224.01,5
+454,2026-07-08,Asia Pacific,Home,236.67,5
+455,2026-07-08,Europe,Accessories,110.57,1
+456,2026-07-08,Latin America,Electronics,598.25,4
+457,2026-07-09,Europe,Electronics,326.56,4
+458,2026-07-09,Latin America,Accessories,230.64,5
+459,2026-07-09,Europe,Apparel,425.24,4
+460,2026-07-09,Asia Pacific,Apparel,122.57,2
+461,2026-07-09,North America,Apparel,228.87,4
+462,2026-07-09,Europe,Apparel,415.91,5
+463,2026-07-09,Asia Pacific,Electronics,130.2,2
+464,2026-07-09,North America,Electronics,1097.24,5
+465,2026-07-09,Latin America,Electronics,237.36,3
+466,2026-07-09,Europe,Electronics,713.14,5
+467,2026-07-09,Asia Pacific,Accessories,392.44,4
+468,2026-07-09,North America,Accessories,521.93,4
+469,2026-07-10,Latin America,Apparel,44.26,1
+470,2026-07-10,Latin America,Electronics,92.96,1
+471,2026-07-10,Europe,Electronics,475.46,2
+472,2026-07-10,Europe,Electronics,429.98,2
+473,2026-07-10,Asia Pacific,Home,150.03,1
+474,2026-07-10,Europe,Apparel,184.58,2
+475,2026-07-10,Europe,Electronics,911.56,4
+476,2026-07-10,Latin America,Home,110.4,3
+477,2026-07-10,North America,Electronics,502.64,3
+478,2026-07-10,Europe,Apparel,179.3,2
+479,2026-07-10,Latin America,Home,174.51,4
+480,2026-07-10,Europe,Apparel,58.63,1
+481,2026-07-11,Latin America,Home,125.91,1
+482,2026-07-11,Latin America,Accessories,50.31,1
+483,2026-07-11,Europe,Electronics,117.65,1
+484,2026-07-11,North America,Accessories,365.9,4
+485,2026-07-11,Asia Pacific,Home,406.34,5
+486,2026-07-11,Latin America,Home,315.78,5
+487,2026-07-11,Europe,Apparel,211.43,3
+488,2026-07-11,Latin America,Apparel,128.69,2
+489,2026-07-11,Asia Pacific,Accessories,361.07,5
+490,2026-07-11,North America,Electronics,263.9,2
+491,2026-07-11,Asia Pacific,Home,105.41,1
+492,2026-07-11,Asia Pacific,Accessories,183.94,3
+493,2026-07-12,Europe,Home,224.16,2
+494,2026-07-12,Asia Pacific,Apparel,116.19,3
+495,2026-07-12,North America,Home,482.24,3
+496,2026-07-12,Asia Pacific,Home,101.56,2
+497,2026-07-12,North America,Accessories,280.6,5
+498,2026-07-12,Europe,Electronics,920.22,4
+499,2026-07-12,Europe,Electronics,402.69,3
+500,2026-07-12,Europe,Electronics,801.54,5
+501,2026-07-12,North America,Electronics,152.02,1
+502,2026-07-12,Asia Pacific,Accessories,182.36,3
+503,2026-07-12,Asia Pacific,Electronics,175.5,1
+504,2026-07-12,North America,Home,986.42,5
+505,2026-07-13,Europe,Home,285.27,2
+506,2026-07-13,Latin America,Electronics,568.21,4
+507,2026-07-13,Asia Pacific,Accessories,241.09,3
+508,2026-07-13,North America,Apparel,354.33,3
+509,2026-07-13,Latin America,Home,272.62,4
+510,2026-07-13,Latin America,Accessories,377.85,4
+511,2026-07-13,Europe,Apparel,418.5,5
+512,2026-07-13,Europe,Electronics,130.23,1
+513,2026-07-13,Europe,Electronics,1101.59,5
+514,2026-07-13,North America,Apparel,93.07,1
+515,2026-07-13,North America,Apparel,435.83,4
+516,2026-07-13,Europe,Home,59.91,1
+517,2026-07-14,Latin America,Home,160.32,4
+518,2026-07-14,Asia Pacific,Accessories,474.03,5
+519,2026-07-14,Latin America,Accessories,187.94,2
+520,2026-07-14,Asia Pacific,Electronics,309.36,2
+521,2026-07-14,Europe,Home,389.45,4
+522,2026-07-14,Latin America,Apparel,28.9,1
+523,2026-07-14,Europe,Electronics,434.04,5
+524,2026-07-14,Latin America,Accessories,95.24,1
+525,2026-07-14,Europe,Electronics,967.06,4
+526,2026-07-14,North America,Home,150.74,1
+527,2026-07-14,Asia Pacific,Apparel,72.17,2
+528,2026-07-14,Asia Pacific,Accessories,210.15,4
+529,2026-07-15,Europe,Electronics,1204.79,5
+530,2026-07-15,North America,Apparel,150.62,3
+531,2026-07-15,Asia Pacific,Home,125.72,1
+532,2026-07-15,Latin America,Accessories,32.21,1
+533,2026-07-15,Latin America,Electronics,253.67,3
+534,2026-07-15,Asia Pacific,Apparel,375.58,4
+535,2026-07-15,Europe,Apparel,539.27,5
+536,2026-07-15,Latin America,Accessories,263.87,5
+537,2026-07-15,Asia Pacific,Accessories,203.15,3
+538,2026-07-15,Europe,Accessories,121.42,1
+539,2026-07-15,North America,Apparel,135.11,2
+540,2026-07-15,Europe,Home,287.53,3
+541,2026-07-16,Europe,Apparel,337.67,4
+542,2026-07-16,North America,Electronics,819.4,5
+543,2026-07-16,Latin America,Apparel,112.54,2
+544,2026-07-16,North America,Home,656.26,4
+545,2026-07-16,Asia Pacific,Apparel,100.5,2
+546,2026-07-16,Asia Pacific,Electronics,593.82,3
+547,2026-07-16,Latin America,Electronics,70.34,1
+548,2026-07-16,Europe,Apparel,201.96,5
+549,2026-07-16,North America,Home,605.07,5
+550,2026-07-16,Europe,Apparel,365.2,4
+551,2026-07-16,Latin America,Accessories,407.68,5
+552,2026-07-16,Europe,Accessories,108.01,2
+553,2026-07-17,Latin America,Apparel,137.31,2
+554,2026-07-17,Europe,Accessories,78.96,2
+555,2026-07-17,Latin America,Home,416.75,5
+556,2026-07-17,North America,Home,333.79,3
+557,2026-07-17,North America,Electronics,720.8,3
+558,2026-07-17,Asia Pacific,Accessories,394.8,4
+559,2026-07-17,Europe,Home,317.44,5
+560,2026-07-17,North America,Electronics,143.21,1
+561,2026-07-17,North America,Electronics,505.41,3
+562,2026-07-17,Europe,Apparel,137.25,3
+563,2026-07-17,Latin America,Accessories,365.12,4
+564,2026-07-17,Latin America,Electronics,579.03,5
+565,2026-07-18,Asia Pacific,Apparel,335.88,5
+566,2026-07-18,Asia Pacific,Accessories,95.35,1
+567,2026-07-18,North America,Electronics,406.23,2
+568,2026-07-18,North America,Home,330.28,3
+569,2026-07-18,North America,Apparel,112.21,1
+570,2026-07-18,Latin America,Accessories,430.65,5
+571,2026-07-18,Asia Pacific,Accessories,346.77,3
+572,2026-07-18,North America,Accessories,117.69,2
+573,2026-07-18,Latin America,Electronics,314.44,5
+574,2026-07-18,Latin America,Accessories,247.88,3
+575,2026-07-18,Asia Pacific,Apparel,358.65,5
+576,2026-07-18,Latin America,Apparel,54.4,1
+577,2026-07-19,Asia Pacific,Apparel,148.59,5
+578,2026-07-19,North America,Apparel,180.38,2
+579,2026-07-19,North America,Home,798.75,4
+580,2026-07-19,North America,Apparel,444.0,5
+581,2026-07-19,Latin America,Accessories,162.99,2
+582,2026-07-19,Latin America,Home,282.4,5
+583,2026-07-19,North America,Accessories,816.85,5
+584,2026-07-19,Latin America,Electronics,250.38,4
+585,2026-07-19,Asia Pacific,Electronics,232.98,2
+586,2026-07-19,North America,Accessories,574.54,4
+587,2026-07-19,Asia Pacific,Apparel,73.44,1
+588,2026-07-19,Europe,Accessories,213.7,4
+589,2026-07-20,Asia Pacific,Electronics,361.3,5
+590,2026-07-20,Latin America,Electronics,77.6,1
+591,2026-07-20,Europe,Apparel,211.94,2
+592,2026-07-20,Europe,Home,560.61,4
+593,2026-07-20,Latin America,Apparel,56.28,2
+594,2026-07-20,North America,Home,699.01,5
+595,2026-07-20,Europe,Electronics,681.94,3
+596,2026-07-20,Europe,Electronics,577.65,3
+597,2026-07-20,Asia Pacific,Apparel,269.09,5
+598,2026-07-20,North America,Home,348.19,4
+599,2026-07-20,Europe,Home,122.86,1
+600,2026-07-20,Latin America,Electronics,519.5,3
+601,2026-07-21,Latin America,Accessories,73.76,1
+602,2026-07-21,Europe,Home,91.94,1
+603,2026-07-21,Europe,Electronics,407.66,2
+604,2026-07-21,Latin America,Accessories,273.19,4
+605,2026-07-21,Asia Pacific,Apparel,216.24,4
+606,2026-07-21,Latin America,Home,517.74,5
+607,2026-07-21,North America,Electronics,1045.46,4
+608,2026-07-21,Asia Pacific,Apparel,29.77,1
+609,2026-07-21,Asia Pacific,Accessories,162.91,2
+610,2026-07-21,Asia Pacific,Electronics,299.34,4
+611,2026-07-21,Asia Pacific,Accessories,195.76,3
+612,2026-07-21,Europe,Accessories,214.37,2
+613,2026-07-22,Asia Pacific,Apparel,372.9,4
+614,2026-07-22,Europe,Accessories,58.52,1
+615,2026-07-22,North America,Accessories,574.69,4
+616,2026-07-22,Latin America,Electronics,717.61,4
+617,2026-07-22,Latin America,Home,78.76,1
+618,2026-07-22,North America,Electronics,1155.41,4
+619,2026-07-22,North America,Electronics,806.01,4
+620,2026-07-22,North America,Electronics,394.38,2
+621,2026-07-22,North America,Electronics,784.7,4
+622,2026-07-22,Asia Pacific,Home,153.84,1
+623,2026-07-22,Asia Pacific,Electronics,620.12,5
+624,2026-07-22,Latin America,Apparel,133.21,4
+625,2026-07-23,Europe,Accessories,320.7,3
+626,2026-07-23,Latin America,Accessories,86.09,1
+627,2026-07-23,Asia Pacific,Home,236.14,3
+628,2026-07-23,Asia Pacific,Apparel,196.78,4
+629,2026-07-23,Europe,Accessories,378.42,4
+630,2026-07-23,Asia Pacific,Apparel,349.0,5
+631,2026-07-23,Latin America,Electronics,549.65,4
+632,2026-07-23,Latin America,Electronics,646.65,5
+633,2026-07-23,Asia Pacific,Apparel,269.03,3
+634,2026-07-23,Latin America,Home,257.45,4
+635,2026-07-23,Latin America,Electronics,171.23,2
+636,2026-07-23,Asia Pacific,Home,400.12,3
+637,2026-07-24,Latin America,Accessories,89.6,1
+638,2026-07-24,Latin America,Accessories,101.52,3
+639,2026-07-24,Latin America,Home,447.45,5
+640,2026-07-24,Europe,Home,332.86,3
+641,2026-07-24,Asia Pacific,Home,204.65,3
+642,2026-07-24,Europe,Home,646.59,4
+643,2026-07-24,Europe,Apparel,167.72,4
+644,2026-07-24,North America,Apparel,455.34,4
+645,2026-07-24,Latin America,Home,148.61,3
+646,2026-07-24,Europe,Apparel,180.88,3
+647,2026-07-24,Asia Pacific,Home,272.46,3
+648,2026-07-24,North America,Home,360.59,2
+649,2026-07-25,Latin America,Home,229.0,3
+650,2026-07-25,Latin America,Electronics,454.79,5
+651,2026-07-25,North America,Apparel,237.34,3
+652,2026-07-25,North America,Electronics,584.58,3
+653,2026-07-25,Latin America,Electronics,200.22,2
+654,2026-07-25,Europe,Home,65.65,1
+655,2026-07-25,Asia Pacific,Accessories,218.39,3
+656,2026-07-25,Asia Pacific,Electronics,654.33,4
+657,2026-07-25,North America,Home,325.41,3
+658,2026-07-25,Europe,Electronics,386.53,3
+659,2026-07-25,Latin America,Electronics,297.64,2
+660,2026-07-25,North America,Accessories,513.06,4
+661,2026-07-26,North America,Home,851.45,4
+662,2026-07-26,Asia Pacific,Electronics,826.75,4
+663,2026-07-26,Europe,Accessories,296.76,3
+664,2026-07-26,Asia Pacific,Home,546.09,5
+665,2026-07-26,Europe,Apparel,205.99,4
+666,2026-07-26,Latin America,Accessories,67.0,2
+667,2026-07-26,Europe,Electronics,1200.25,5
+668,2026-07-26,Europe,Apparel,201.81,3
+669,2026-07-26,Europe,Apparel,49.26,1
+670,2026-07-26,Europe,Electronics,504.27,3
+671,2026-07-26,Asia Pacific,Electronics,328.09,4
+672,2026-07-26,Latin America,Accessories,195.5,3
+673,2026-07-27,Latin America,Electronics,162.44,2
+674,2026-07-27,Latin America,Accessories,348.69,5
+675,2026-07-27,Asia Pacific,Accessories,124.72,3
+676,2026-07-27,Latin America,Electronics,117.21,2
+677,2026-07-27,Latin America,Accessories,274.61,3
+678,2026-07-27,Asia Pacific,Electronics,223.34,1
+679,2026-07-27,Europe,Home,282.99,3
+680,2026-07-27,Latin America,Accessories,270.3,3
+681,2026-07-27,Asia Pacific,Accessories,73.78,2
+682,2026-07-27,Latin America,Electronics,100.05,1
+683,2026-07-27,Asia Pacific,Apparel,181.5,3
+684,2026-07-27,North America,Electronics,1107.26,5
+685,2026-07-28,Europe,Apparel,72.74,1
+686,2026-07-28,Latin America,Apparel,265.18,5
+687,2026-07-28,North America,Home,839.0,5
+688,2026-07-28,Asia Pacific,Electronics,226.82,1
+689,2026-07-28,Latin America,Apparel,148.63,3
+690,2026-07-28,Europe,Apparel,130.52,3
+691,2026-07-28,North America,Apparel,108.61,1
+692,2026-07-28,Latin America,Home,464.45,4
+693,2026-07-28,North America,Electronics,1368.65,5
+694,2026-07-28,Latin America,Apparel,177.79,4
+695,2026-07-28,Europe,Apparel,113.43,3
+696,2026-07-28,Latin America,Home,115.78,2
+697,2026-07-29,Asia Pacific,Home,396.17,3
+698,2026-07-29,Asia Pacific,Home,66.59,1
+699,2026-07-29,North America,Accessories,486.13,4
+700,2026-07-29,Europe,Accessories,583.79,5
+701,2026-07-29,Latin America,Home,265.32,2
+702,2026-07-29,Latin America,Electronics,77.03,1
+703,2026-07-29,North America,Accessories,286.87,4
+704,2026-07-29,Latin America,Apparel,44.2,1
+705,2026-07-29,Europe,Home,434.1,4
+706,2026-07-29,Latin America,Electronics,569.35,4
+707,2026-07-29,Europe,Electronics,389.7,2
+708,2026-07-29,North America,Accessories,343.99,5
+709,2026-07-30,Europe,Accessories,304.79,3
+710,2026-07-30,Asia Pacific,Electronics,75.18,1
+711,2026-07-30,Asia Pacific,Accessories,449.39,5
+712,2026-07-30,North America,Home,661.15,5
+713,2026-07-30,Asia Pacific,Accessories,479.19,5
+714,2026-07-30,North America,Home,699.33,5
+715,2026-07-30,Europe,Accessories,318.09,3
+716,2026-07-30,North America,Accessories,864.61,5
+717,2026-07-30,Asia Pacific,Apparel,97.29,3
+718,2026-07-30,Asia Pacific,Electronics,226.69,1
+719,2026-07-30,Asia Pacific,Apparel,485.22,5
+720,2026-07-30,Latin America,Accessories,368.4,5
+721,2026-07-31,North America,Apparel,551.82,5
+722,2026-07-31,Europe,Electronics,438.72,4
+723,2026-07-31,North America,Home,728.78,5
+724,2026-07-31,North America,Home,168.65,1
+725,2026-07-31,North America,Electronics,575.62,2
+726,2026-07-31,North America,Home,561.11,3
+727,2026-07-31,Latin America,Accessories,81.07,1
+728,2026-07-31,North America,Electronics,300.09,2
+729,2026-07-31,Asia Pacific,Accessories,345.88,4
+730,2026-07-31,Latin America,Apparel,76.86,1
+731,2026-07-31,North America,Apparel,524.82,4
+732,2026-07-31,Latin America,Home,624.68,5
+733,2026-08-01,Europe,Apparel,125.78,2
+734,2026-08-01,Europe,Electronics,1128.82,5
+735,2026-08-01,Asia Pacific,Home,73.07,1
+736,2026-08-01,Latin America,Home,574.54,5
+737,2026-08-01,Latin America,Accessories,238.63,4
+738,2026-08-01,Latin America,Apparel,160.58,5
+739,2026-08-01,Europe,Accessories,129.79,1
+740,2026-08-01,Latin America,Accessories,51.74,1
+741,2026-08-01,North America,Home,417.32,3
+742,2026-08-01,Asia Pacific,Home,316.51,3
+743,2026-08-01,Asia Pacific,Accessories,265.46,5
+744,2026-08-01,Latin America,Home,199.61,4
+745,2026-08-02,Europe,Apparel,114.76,1
+746,2026-08-02,North America,Electronics,176.92,1
+747,2026-08-02,Asia Pacific,Electronics,905.1,4
+748,2026-08-02,Latin America,Apparel,161.05,3
+749,2026-08-02,Latin America,Electronics,343.95,2
+750,2026-08-02,Europe,Apparel,225.3,4
+751,2026-08-02,Asia Pacific,Apparel,329.73,4
+752,2026-08-02,Asia Pacific,Home,94.85,2
+753,2026-08-02,Asia Pacific,Home,275.0,5
+754,2026-08-02,Asia Pacific,Electronics,737.11,4
+755,2026-08-02,Latin America,Accessories,365.97,4
+756,2026-08-02,Latin America,Accessories,287.72,3
+757,2026-08-03,Europe,Apparel,91.29,2
+758,2026-08-03,North America,Electronics,621.21,3
+759,2026-08-03,North America,Apparel,124.37,3
+760,2026-08-03,North America,Apparel,465.28,4
+761,2026-08-03,Europe,Apparel,250.48,3
+762,2026-08-03,Europe,Accessories,388.65,3
+763,2026-08-03,Asia Pacific,Apparel,255.48,3
+764,2026-08-03,Asia Pacific,Electronics,458.0,2
+765,2026-08-03,Latin America,Apparel,163.05,2
+766,2026-08-03,North America,Electronics,953.82,3
+767,2026-08-03,Asia Pacific,Accessories,326.65,4
+768,2026-08-03,Europe,Home,831.69,5
+769,2026-08-04,North America,Home,714.35,4
+770,2026-08-04,Latin America,Home,49.43,1
+771,2026-08-04,North America,Apparel,389.33,3
+772,2026-08-04,Latin America,Electronics,297.93,2
+773,2026-08-04,North America,Apparel,92.51,1
+774,2026-08-04,Asia Pacific,Electronics,419.64,3
+775,2026-08-04,Latin America,Apparel,92.66,2
+776,2026-08-04,North America,Home,388.41,5
+777,2026-08-04,Latin America,Electronics,165.55,2
+778,2026-08-04,Asia Pacific,Accessories,205.27,2
+779,2026-08-04,Asia Pacific,Apparel,159.86,2
+780,2026-08-04,Latin America,Electronics,368.67,2
+781,2026-08-05,Latin America,Apparel,191.81,3
+782,2026-08-05,Latin America,Apparel,73.84,1
+783,2026-08-05,Asia Pacific,Home,267.49,2
+784,2026-08-05,Asia Pacific,Apparel,153.88,4
+785,2026-08-05,Latin America,Accessories,453.33,5
+786,2026-08-05,North America,Accessories,152.89,1
+787,2026-08-05,Europe,Electronics,198.96,1
+788,2026-08-05,North America,Electronics,949.12,5
+789,2026-08-05,North America,Home,331.76,3
+790,2026-08-05,Europe,Electronics,475.99,3
+791,2026-08-05,North America,Home,437.61,2
+792,2026-08-05,Europe,Apparel,173.7,2
+793,2026-08-06,Asia Pacific,Electronics,270.14,2
+794,2026-08-06,North America,Accessories,188.88,2
+795,2026-08-06,North America,Accessories,656.8,5
+796,2026-08-06,Europe,Apparel,77.93,1
+797,2026-08-06,Europe,Home,196.33,2
+798,2026-08-06,Latin America,Home,272.22,2
+799,2026-08-06,North America,Home,390.89,3
+800,2026-08-06,Europe,Electronics,888.46,5
+801,2026-08-06,North America,Home,80.82,1
+802,2026-08-06,Europe,Apparel,131.21,2
+803,2026-08-06,Europe,Home,613.12,4
+804,2026-08-06,Latin America,Electronics,527.22,5
+805,2026-08-07,Europe,Accessories,79.18,1
+806,2026-08-07,Asia Pacific,Home,257.32,2
+807,2026-08-07,Asia Pacific,Home,127.24,1
+808,2026-08-07,Asia Pacific,Electronics,140.89,2
+809,2026-08-07,North America,Home,352.37,3
+810,2026-08-07,North America,Accessories,511.03,3
+811,2026-08-07,Europe,Home,239.99,3
+812,2026-08-07,Asia Pacific,Apparel,130.77,2
+813,2026-08-07,Latin America,Home,203.13,5
+814,2026-08-07,North America,Apparel,541.61,4
+815,2026-08-07,Asia Pacific,Home,795.92,5
+816,2026-08-07,Latin America,Home,373.94,5
+817,2026-08-08,Asia Pacific,Home,268.56,3
+818,2026-08-08,Asia Pacific,Electronics,287.48,3
+819,2026-08-08,North America,Apparel,293.42,3
+820,2026-08-08,North America,Home,155.92,1
+821,2026-08-08,Europe,Apparel,228.6,3
+822,2026-08-08,Europe,Accessories,330.1,4
+823,2026-08-08,Latin America,Apparel,296.04,4
+824,2026-08-08,Europe,Apparel,95.11,1
+825,2026-08-08,Latin America,Home,248.4,2
+826,2026-08-08,North America,Home,95.54,1
+827,2026-08-08,Latin America,Home,214.87,2
+828,2026-08-08,Europe,Apparel,470.01,5
+829,2026-08-09,Latin America,Accessories,273.61,3
+830,2026-08-09,Asia Pacific,Apparel,73.85,1
+831,2026-08-09,Asia Pacific,Home,89.62,1
+832,2026-08-09,Latin America,Home,124.19,1
+833,2026-08-09,Europe,Accessories,124.4,3
+834,2026-08-09,Europe,Electronics,126.66,1
+835,2026-08-09,North America,Apparel,268.98,4
+836,2026-08-09,Asia Pacific,Home,750.13,5
+837,2026-08-09,Latin America,Electronics,764.58,5
+838,2026-08-09,Latin America,Home,325.05,5
+839,2026-08-09,North America,Electronics,266.17,1
+840,2026-08-09,North America,Apparel,362.02,5
+841,2026-08-10,Europe,Electronics,698.59,4
+842,2026-08-10,Asia Pacific,Home,638.2,4
+843,2026-08-10,Latin America,Home,396.23,4
+844,2026-08-10,North America,Accessories,309.0,4
+845,2026-08-10,Latin America,Home,64.78,1
+846,2026-08-10,Latin America,Home,121.18,3
+847,2026-08-10,Asia Pacific,Home,130.5,1
+848,2026-08-10,Asia Pacific,Apparel,173.62,5
+849,2026-08-10,Latin America,Apparel,81.88,2
+850,2026-08-10,North America,Home,494.52,5
+851,2026-08-10,North America,Home,457.21,2
+852,2026-08-10,Latin America,Apparel,69.29,1
+853,2026-08-11,Asia Pacific,Accessories,347.03,4
+854,2026-08-11,Asia Pacific,Home,206.96,3
+855,2026-08-11,Asia Pacific,Electronics,548.66,3
+856,2026-08-11,Asia Pacific,Home,131.06,2
+857,2026-08-11,Latin America,Home,169.5,3
+858,2026-08-11,Europe,Home,491.24,5
+859,2026-08-11,Europe,Accessories,162.73,3
+860,2026-08-11,Latin America,Accessories,513.18,5
+861,2026-08-11,Europe,Electronics,797.74,4
+862,2026-08-11,Latin America,Accessories,230.18,5
+863,2026-08-11,Asia Pacific,Apparel,146.59,2
+864,2026-08-11,North America,Accessories,111.2,2
+865,2026-08-12,Asia Pacific,Electronics,170.99,1
+866,2026-08-12,Latin America,Electronics,902.65,5
+867,2026-08-12,Latin America,Home,291.64,3
+868,2026-08-12,Europe,Electronics,497.33,5
+869,2026-08-12,North America,Home,451.03,5
+870,2026-08-12,North America,Electronics,294.09,2
+871,2026-08-12,North America,Accessories,132.72,2
+872,2026-08-12,Asia Pacific,Accessories,119.72,3
+873,2026-08-12,North America,Accessories,658.46,4
+874,2026-08-12,Europe,Apparel,76.1,1
+875,2026-08-12,Asia Pacific,Electronics,335.63,2
+876,2026-08-12,Europe,Accessories,156.09,2
+877,2026-08-13,North America,Electronics,331.68,3
+878,2026-08-13,North America,Electronics,547.23,5
+879,2026-08-13,Latin America,Accessories,284.12,5
+880,2026-08-13,North America,Apparel,263.56,2
+881,2026-08-13,Latin America,Accessories,114.22,2
+882,2026-08-13,Europe,Home,351.29,5
+883,2026-08-13,Europe,Apparel,358.78,5
+884,2026-08-13,Asia Pacific,Home,316.17,4
+885,2026-08-13,Latin America,Home,187.11,2
+886,2026-08-13,Europe,Home,142.33,1
+887,2026-08-13,North America,Accessories,175.81,1
+888,2026-08-13,Latin America,Electronics,607.32,5
+889,2026-08-14,Asia Pacific,Apparel,149.41,2
+890,2026-08-14,Latin America,Home,280.34,4
+891,2026-08-14,Latin America,Electronics,693.78,5
+892,2026-08-14,Asia Pacific,Electronics,204.37,1
+893,2026-08-14,Latin America,Accessories,157.17,3
+894,2026-08-14,North America,Home,104.57,1
+895,2026-08-14,North America,Accessories,74.72,1
+896,2026-08-14,Latin America,Apparel,335.99,4
+897,2026-08-14,North America,Apparel,376.43,4
+898,2026-08-14,Latin America,Accessories,316.86,5
+899,2026-08-14,Latin America,Apparel,244.57,5
+900,2026-08-14,Europe,Accessories,128.33,3
+901,2026-08-15,Asia Pacific,Accessories,66.06,1
+902,2026-08-15,Europe,Electronics,919.57,5
+903,2026-08-15,Latin America,Accessories,235.61,4
+904,2026-08-15,Asia Pacific,Home,235.29,4
+905,2026-08-15,North America,Home,131.35,1
+906,2026-08-15,Europe,Accessories,371.53,4
+907,2026-08-15,Europe,Electronics,137.84,1
+908,2026-08-15,Asia Pacific,Accessories,83.88,2
+909,2026-08-15,Europe,Home,72.83,1
+910,2026-08-15,Latin America,Home,163.54,3
+911,2026-08-15,North America,Apparel,342.26,4
+912,2026-08-15,Asia Pacific,Home,482.92,3
+913,2026-08-16,Europe,Apparel,382.93,4
+914,2026-08-16,Latin America,Home,594.1,5
+915,2026-08-16,North America,Accessories,157.93,1
+916,2026-08-16,Latin America,Accessories,120.59,3
+917,2026-08-16,Europe,Home,653.01,4
+918,2026-08-16,Asia Pacific,Apparel,306.82,4
+919,2026-08-16,Latin America,Apparel,77.82,1
+920,2026-08-16,Europe,Electronics,509.13,5
+921,2026-08-16,Latin America,Apparel,77.83,3
+922,2026-08-16,Asia Pacific,Home,274.88,5
+923,2026-08-16,Europe,Electronics,1257.19,5
+924,2026-08-16,Latin America,Home,196.59,2
+925,2026-08-17,Europe,Electronics,717.6,3
+926,2026-08-17,Europe,Electronics,768.07,3
+927,2026-08-17,North America,Accessories,319.03,2
+928,2026-08-17,Europe,Accessories,508.14,4
+929,2026-08-17,Asia Pacific,Accessories,350.04,4
+930,2026-08-17,Europe,Apparel,371.45,4
+931,2026-08-17,Asia Pacific,Accessories,329.7,4
+932,2026-08-17,Asia Pacific,Electronics,596.73,4
+933,2026-08-17,Asia Pacific,Accessories,332.6,3
+934,2026-08-17,Asia Pacific,Home,133.15,1
+935,2026-08-17,Europe,Accessories,54.29,1
+936,2026-08-17,Asia Pacific,Electronics,438.58,2
+937,2026-08-18,North America,Apparel,183.07,3
+938,2026-08-18,Latin America,Electronics,996.94,5
+939,2026-08-18,Asia Pacific,Home,761.58,5
+940,2026-08-18,Asia Pacific,Home,144.03,1
+941,2026-08-18,Latin America,Electronics,631.78,5
+942,2026-08-18,Latin America,Apparel,71.76,1
+943,2026-08-18,Asia Pacific,Accessories,432.87,5
+944,2026-08-18,Latin America,Electronics,124.82,1
+945,2026-08-18,Latin America,Accessories,271.79,5
+946,2026-08-18,North America,Electronics,1140.76,5
+947,2026-08-18,Europe,Apparel,81.16,1
+948,2026-08-18,North America,Apparel,47.12,1
+949,2026-08-19,North America,Accessories,580.16,4
+950,2026-08-19,Europe,Electronics,555.0,2
+951,2026-08-19,North America,Accessories,173.49,1
+952,2026-08-19,North America,Accessories,272.13,2
+953,2026-08-19,Latin America,Accessories,37.22,1
+954,2026-08-19,Europe,Apparel,334.55,5
+955,2026-08-19,Asia Pacific,Electronics,174.84,1
+956,2026-08-19,Asia Pacific,Apparel,51.06,1
+957,2026-08-19,Asia Pacific,Home,222.26,3
+958,2026-08-19,North America,Accessories,302.09,3
+959,2026-08-19,North America,Apparel,196.28,2
+960,2026-08-19,Europe,Electronics,106.54,1
+961,2026-08-20,North America,Home,412.75,2
+962,2026-08-20,North America,Electronics,686.53,4
+963,2026-08-20,Latin America,Home,196.1,3
+964,2026-08-20,Latin America,Electronics,516.97,3
+965,2026-08-20,Latin America,Apparel,87.3,3
+966,2026-08-20,Latin America,Electronics,325.88,3
+967,2026-08-20,Asia Pacific,Apparel,77.05,2
+968,2026-08-20,Europe,Electronics,1090.43,4
+969,2026-08-20,North America,Electronics,277.48,1
+970,2026-08-20,Latin America,Electronics,249.84,3
+971,2026-08-20,North America,Electronics,212.14,2
+972,2026-08-20,Latin America,Electronics,564.9,4
+973,2026-08-21,Asia Pacific,Electronics,391.8,5
+974,2026-08-21,Latin America,Apparel,51.01,1
+975,2026-08-21,Latin America,Accessories,32.39,1
+976,2026-08-21,Europe,Electronics,561.9,3
+977,2026-08-21,North America,Apparel,172.54,3
+978,2026-08-21,Latin America,Apparel,77.5,2
+979,2026-08-21,Latin America,Accessories,101.9,1
+980,2026-08-21,Europe,Home,74.18,1
+981,2026-08-21,North America,Apparel,449.32,3
+982,2026-08-21,Asia Pacific,Electronics,257.94,2
+983,2026-08-21,Latin America,Home,316.94,3
+984,2026-08-21,Europe,Electronics,877.08,5
+985,2026-08-22,Latin America,Accessories,187.16,2
+986,2026-08-22,North America,Home,489.77,2
+987,2026-08-22,Latin America,Home,170.29,2
+988,2026-08-22,Latin America,Home,166.04,3
+989,2026-08-22,North America,Home,231.96,2
+990,2026-08-22,Europe,Electronics,393.82,4
+991,2026-08-22,North America,Electronics,496.21,2
+992,2026-08-22,Asia Pacific,Electronics,1032.21,5
+993,2026-08-22,Asia Pacific,Apparel,43.53,1
+994,2026-08-22,Latin America,Electronics,308.76,2
+995,2026-08-22,Latin America,Apparel,121.35,2
+996,2026-08-22,North America,Home,918.09,4
+997,2026-08-23,Asia Pacific,Apparel,197.84,2
+998,2026-08-23,Asia Pacific,Apparel,425.05,5
+999,2026-08-23,North America,Apparel,273.35,3
+1000,2026-08-23,North America,Apparel,145.62,3
+1001,2026-08-23,Europe,Accessories,231.1,5
+1002,2026-08-23,Latin America,Apparel,113.32,2
+1003,2026-08-23,Latin America,Home,348.12,4
+1004,2026-08-23,Europe,Apparel,263.18,5
+1005,2026-08-23,Asia Pacific,Home,449.33,3
+1006,2026-08-23,North America,Home,365.08,3
+1007,2026-08-23,North America,Accessories,405.3,5
+1008,2026-08-23,North America,Accessories,312.85,5
+1009,2026-08-24,Latin America,Electronics,141.86,1
+1010,2026-08-24,North America,Accessories,160.51,1
+1011,2026-08-24,Latin America,Apparel,83.47,1
+1012,2026-08-24,Europe,Accessories,510.0,4
+1013,2026-08-24,Latin America,Accessories,88.06,2
+1014,2026-08-24,Europe,Accessories,293.88,2
+1015,2026-08-24,North America,Apparel,318.18,3
+1016,2026-08-24,North America,Apparel,143.85,2
+1017,2026-08-24,North America,Apparel,151.33,1
+1018,2026-08-24,Latin America,Electronics,466.18,4
+1019,2026-08-24,North America,Home,160.79,1
+1020,2026-08-24,Latin America,Apparel,53.63,2
+1021,2026-08-25,Latin America,Electronics,447.13,3
+1022,2026-08-25,Europe,Home,192.38,2
+1023,2026-08-25,Asia Pacific,Home,573.28,5
+1024,2026-08-25,Europe,Accessories,377.54,3
+1025,2026-08-25,Asia Pacific,Home,674.43,5
+1026,2026-08-25,Europe,Home,447.17,3
+1027,2026-08-25,North America,Home,192.69,1
+1028,2026-08-25,Latin America,Accessories,119.27,3
+1029,2026-08-25,Asia Pacific,Accessories,406.08,4
+1030,2026-08-25,Europe,Electronics,611.73,4
+1031,2026-08-25,Europe,Electronics,793.99,5
+1032,2026-08-25,Asia Pacific,Accessories,264.76,5
+1033,2026-08-26,Latin America,Accessories,93.66,1
+1034,2026-08-26,North America,Electronics,1675.37,5
+1035,2026-08-26,North America,Apparel,339.84,4
+1036,2026-08-26,Asia Pacific,Apparel,196.18,4
+1037,2026-08-26,Europe,Home,527.11,3
+1038,2026-08-26,North America,Home,754.72,5
+1039,2026-08-26,Latin America,Accessories,285.26,4
+1040,2026-08-26,Asia Pacific,Electronics,358.08,4
+1041,2026-08-26,Europe,Apparel,213.89,4
+1042,2026-08-26,North America,Home,345.07,3
+1043,2026-08-26,Latin America,Apparel,122.73,2
+1044,2026-08-26,Asia Pacific,Apparel,92.49,2
+1045,2026-08-27,Latin America,Apparel,43.78,1
+1046,2026-08-27,North America,Accessories,176.06,2
+1047,2026-08-27,Asia Pacific,Electronics,560.67,5
+1048,2026-08-27,North America,Electronics,1003.81,4
+1049,2026-08-27,Latin America,Home,142.24,1
+1050,2026-08-27,Latin America,Accessories,212.11,5
+1051,2026-08-27,Latin America,Accessories,388.48,4
+1052,2026-08-27,Europe,Home,317.48,5
+1053,2026-08-27,Europe,Accessories,417.23,4
+1054,2026-08-27,Asia Pacific,Home,137.24,1
+1055,2026-08-27,Europe,Accessories,137.67,1
+1056,2026-08-27,North America,Accessories,109.89,1
+1057,2026-08-28,Europe,Home,548.47,4
+1058,2026-08-28,Europe,Electronics,181.23,1
+1059,2026-08-28,Europe,Electronics,321.33,3
+1060,2026-08-28,North America,Home,296.47,4
+1061,2026-08-28,Asia Pacific,Home,124.29,2
+1062,2026-08-28,Europe,Accessories,62.72,1
+1063,2026-08-28,North America,Accessories,243.39,4
+1064,2026-08-28,Europe,Accessories,74.54,1
+1065,2026-08-28,Asia Pacific,Accessories,185.31,5
+1066,2026-08-28,Latin America,Accessories,112.08,2
+1067,2026-08-28,Asia Pacific,Electronics,364.41,3
+1068,2026-08-28,Latin America,Apparel,331.79,4
+1069,2026-08-29,Europe,Electronics,661.89,3
+1070,2026-08-29,Europe,Accessories,133.76,2
+1071,2026-08-29,North America,Home,1143.5,5
+1072,2026-08-29,Europe,Electronics,562.08,4
+1073,2026-08-29,Asia Pacific,Apparel,204.17,5
+1074,2026-08-29,Asia Pacific,Apparel,334.16,4
+1075,2026-08-29,Asia Pacific,Accessories,364.65,4
+1076,2026-08-29,Asia Pacific,Home,146.43,2
+1077,2026-08-29,Asia Pacific,Apparel,180.63,3
+1078,2026-08-29,Asia Pacific,Home,545.81,4
+1079,2026-08-29,Europe,Electronics,623.16,5
+1080,2026-08-29,Latin America,Apparel,119.95,2
+1081,2026-08-30,North America,Electronics,1437.78,4
+1082,2026-08-30,Latin America,Accessories,273.6,5
+1083,2026-08-30,Asia Pacific,Electronics,985.44,5
+1084,2026-08-30,Latin America,Accessories,323.46,4
+1085,2026-08-30,Latin America,Electronics,490.83,4
+1086,2026-08-30,Asia Pacific,Home,330.42,3
+1087,2026-08-30,Europe,Apparel,337.94,4
+1088,2026-08-30,North America,Accessories,228.66,2
+1089,2026-08-30,Asia Pacific,Apparel,348.48,5
+1090,2026-08-30,North America,Accessories,220.59,3
+1091,2026-08-30,North America,Home,961.93,5
+1092,2026-08-30,North America,Home,260.54,2
+1093,2026-08-31,Latin America,Electronics,207.0,1
+1094,2026-08-31,Latin America,Accessories,254.13,3
+1095,2026-08-31,North America,Apparel,447.9,5
+1096,2026-08-31,North America,Home,152.5,1
+1097,2026-08-31,Latin America,Home,108.29,2
+1098,2026-08-31,Latin America,Home,205.64,4
+1099,2026-08-31,Latin America,Accessories,222.75,3
+1100,2026-08-31,North America,Electronics,617.36,2
+1101,2026-08-31,Asia Pacific,Electronics,410.26,3
+1102,2026-08-31,Asia Pacific,Accessories,111.12,1
+1103,2026-08-31,Asia Pacific,Apparel,41.38,1
+1104,2026-08-31,Latin America,Accessories,131.54,2
+1105,2026-09-01,Asia Pacific,Electronics,1244.75,5
+1106,2026-09-01,North America,Home,217.5,1
+1107,2026-09-01,Europe,Home,493.0,4
+1108,2026-09-01,North America,Accessories,167.81,1
+1109,2026-09-01,North America,Apparel,110.46,1
+1110,2026-09-01,Europe,Home,539.9,5
+1111,2026-09-01,Latin America,Apparel,176.82,3
+1112,2026-09-01,Asia Pacific,Home,147.63,1
+1113,2026-09-01,North America,Apparel,193.74,2
+1114,2026-09-01,Asia Pacific,Electronics,386.89,2
+1115,2026-09-01,Latin America,Electronics,318.2,2
+1116,2026-09-01,Asia Pacific,Home,151.55,1
+1117,2026-09-02,North America,Apparel,402.29,5
+1118,2026-09-02,North America,Home,759.06,5
+1119,2026-09-02,Asia Pacific,Apparel,73.42,1
+1120,2026-09-02,Europe,Electronics,1324.95,5
+1121,2026-09-02,Asia Pacific,Home,400.73,5
+1122,2026-09-02,Latin America,Electronics,349.53,3
+1123,2026-09-02,Asia Pacific,Electronics,511.82,3
+1124,2026-09-02,Asia Pacific,Electronics,667.51,3
+1125,2026-09-02,Europe,Apparel,451.07,4
+1126,2026-09-02,Latin America,Electronics,783.91,5
+1127,2026-09-02,North America,Electronics,930.51,4
+1128,2026-09-02,Asia Pacific,Home,160.59,1
+1129,2026-09-03,North America,Apparel,192.35,2
+1130,2026-09-03,Europe,Apparel,283.49,3
+1131,2026-09-03,North America,Apparel,219.28,2
+1132,2026-09-03,North America,Home,695.53,4
+1133,2026-09-03,Europe,Apparel,174.15,2
+1134,2026-09-03,Latin America,Accessories,126.34,2
+1135,2026-09-03,Europe,Electronics,524.21,4
+1136,2026-09-03,Latin America,Electronics,245.24,2
+1137,2026-09-03,Asia Pacific,Accessories,485.65,4
+1138,2026-09-03,Europe,Apparel,612.56,5
+1139,2026-09-03,Asia Pacific,Home,174.22,1
+1140,2026-09-03,Asia Pacific,Accessories,77.12,1
+1141,2026-09-04,Latin America,Apparel,109.33,3
+1142,2026-09-04,North America,Apparel,188.19,2
+1143,2026-09-04,North America,Accessories,113.96,2
+1144,2026-09-04,Latin America,Home,260.25,2
+1145,2026-09-04,Latin America,Accessories,246.4,5
+1146,2026-09-04,North America,Apparel,132.1,1
+1147,2026-09-04,Latin America,Apparel,200.57,3
+1148,2026-09-04,Europe,Home,783.47,5
+1149,2026-09-04,Europe,Apparel,173.07,3
+1150,2026-09-04,North America,Accessories,278.11,4
+1151,2026-09-04,Asia Pacific,Home,623.2,4
+1152,2026-09-04,Asia Pacific,Electronics,195.8,2
+1153,2026-09-05,Asia Pacific,Home,366.79,4
+1154,2026-09-05,Europe,Home,424.45,4
+1155,2026-09-05,Asia Pacific,Apparel,103.46,2
+1156,2026-09-05,Latin America,Home,579.0,5
+1157,2026-09-05,North America,Home,1093.39,5
+1158,2026-09-05,Asia Pacific,Apparel,93.35,1
+1159,2026-09-05,Asia Pacific,Home,298.53,5
+1160,2026-09-05,North America,Home,1220.04,5
+1161,2026-09-05,Asia Pacific,Electronics,348.43,3
+1162,2026-09-05,Latin America,Electronics,430.53,3
+1163,2026-09-05,Europe,Home,704.52,4
+1164,2026-09-05,Europe,Apparel,121.79,1
+1165,2026-09-06,Asia Pacific,Accessories,150.85,4
+1166,2026-09-06,Europe,Electronics,387.9,2
+1167,2026-09-06,Europe,Home,130.83,1
+1168,2026-09-06,North America,Accessories,57.44,1
+1169,2026-09-06,North America,Home,830.3,5
+1170,2026-09-06,Europe,Electronics,272.39,1
+1171,2026-09-06,Latin America,Electronics,349.14,4
+1172,2026-09-06,Latin America,Apparel,192.92,5
+1173,2026-09-06,Europe,Apparel,219.8,4
+1174,2026-09-06,Latin America,Accessories,191.66,2
+1175,2026-09-06,Asia Pacific,Electronics,376.62,2
+1176,2026-09-06,Europe,Home,750.81,5
+1177,2026-09-07,North America,Apparel,672.89,5
+1178,2026-09-07,North America,Accessories,497.31,4
+1179,2026-09-07,Latin America,Accessories,94.25,2
+1180,2026-09-07,North America,Accessories,342.2,3
+1181,2026-09-07,Europe,Accessories,438.8,3
+1182,2026-09-07,North America,Accessories,242.76,3
+1183,2026-09-07,Europe,Apparel,188.3,4
+1184,2026-09-07,Asia Pacific,Accessories,383.27,4
+1185,2026-09-07,Europe,Apparel,256.44,3
+1186,2026-09-07,North America,Apparel,373.09,4
+1187,2026-09-07,Asia Pacific,Accessories,231.97,2
+1188,2026-09-07,Europe,Accessories,604.26,4
+1189,2026-09-08,Asia Pacific,Home,476.4,4
+1190,2026-09-08,Europe,Electronics,938.75,5
+1191,2026-09-08,North America,Electronics,785.4,3
+1192,2026-09-08,North America,Accessories,847.18,5
+1193,2026-09-08,Asia Pacific,Accessories,565.71,5
+1194,2026-09-08,Asia Pacific,Home,153.87,1
+1195,2026-09-08,Asia Pacific,Electronics,647.12,3
+1196,2026-09-08,Latin America,Home,383.72,5
+1197,2026-09-08,Europe,Home,854.42,5
+1198,2026-09-08,Europe,Accessories,349.05,4
+1199,2026-09-08,Latin America,Accessories,104.31,2
+1200,2026-09-08,Europe,Accessories,132.03,1
+1201,2026-09-09,Europe,Electronics,106.79,1
+1202,2026-09-09,Latin America,Apparel,256.27,4
+1203,2026-09-09,North America,Home,191.4,1
+1204,2026-09-09,Latin America,Accessories,359.06,4
+1205,2026-09-09,North America,Electronics,532.09,5
+1206,2026-09-09,North America,Accessories,324.36,2
+1207,2026-09-09,Asia Pacific,Accessories,124.07,2
+1208,2026-09-09,Europe,Electronics,545.32,4
+1209,2026-09-09,North America,Home,761.28,5
+1210,2026-09-09,Asia Pacific,Accessories,140.32,2
+1211,2026-09-09,Europe,Apparel,149.4,4
+1212,2026-09-09,Latin America,Home,56.63,1
+1213,2026-09-10,Asia Pacific,Home,569.8,5
+1214,2026-09-10,Latin America,Accessories,192.05,3
+1215,2026-09-10,Latin America,Apparel,127.47,2
+1216,2026-09-10,Asia Pacific,Accessories,142.7,2
+1217,2026-09-10,Europe,Home,91.99,1
+1218,2026-09-10,Latin America,Home,178.03,2
+1219,2026-09-10,North America,Home,361.63,3
+1220,2026-09-10,Europe,Apparel,109.22,1
+1221,2026-09-10,Latin America,Apparel,124.64,3
+1222,2026-09-10,Asia Pacific,Electronics,742.5,4
+1223,2026-09-10,Europe,Apparel,327.32,5
+1224,2026-09-10,North America,Apparel,313.65,5
+1225,2026-09-11,Latin America,Electronics,379.65,2
+1226,2026-09-11,Asia Pacific,Accessories,132.49,2
+1227,2026-09-11,Asia Pacific,Electronics,736.03,3
+1228,2026-09-11,North America,Apparel,450.27,3
+1229,2026-09-11,North America,Electronics,344.82,3
+1230,2026-09-11,Latin America,Electronics,515.54,4
+1231,2026-09-11,Europe,Apparel,220.85,3
+1232,2026-09-11,Latin America,Home,321.4,5
+1233,2026-09-11,North America,Apparel,333.88,5
+1234,2026-09-11,North America,Home,1287.69,5
+1235,2026-09-11,Latin America,Home,188.62,2
+1236,2026-09-11,Asia Pacific,Home,753.11,5
+1237,2026-09-12,Asia Pacific,Apparel,213.29,2
+1238,2026-09-12,Asia Pacific,Electronics,677.53,3
+1239,2026-09-12,Latin America,Accessories,504.2,5
+1240,2026-09-12,Latin America,Home,273.06,4
+1241,2026-09-12,Latin America,Apparel,82.07,1
+1242,2026-09-12,Europe,Electronics,724.06,4
+1243,2026-09-12,Asia Pacific,Apparel,145.69,3
+1244,2026-09-12,Latin America,Accessories,493.97,5
+1245,2026-09-12,North America,Apparel,162.63,2
+1246,2026-09-12,North America,Accessories,426.34,3
+1247,2026-09-12,North America,Accessories,173.47,2
+1248,2026-09-12,Asia Pacific,Home,122.4,1
+1249,2026-09-13,North America,Home,216.97,2
+1250,2026-09-13,Latin America,Accessories,296.5,4
+1251,2026-09-13,Latin America,Electronics,242.54,2
+1252,2026-09-13,Asia Pacific,Home,277.33,2
+1253,2026-09-13,North America,Apparel,329.39,4
+1254,2026-09-13,Europe,Home,203.38,1
+1255,2026-09-13,Asia Pacific,Electronics,404.51,3
+1256,2026-09-13,Europe,Home,583.37,3
+1257,2026-09-13,Asia Pacific,Home,69.12,1
+1258,2026-09-13,Latin America,Home,288.43,2
+1259,2026-09-13,North America,Home,780.37,4
+1260,2026-09-13,Asia Pacific,Home,752.86,5
+1261,2026-09-14,Europe,Accessories,504.73,5
+1262,2026-09-14,North America,Apparel,157.02,1
+1263,2026-09-14,North America,Accessories,79.2,1
+1264,2026-09-14,North America,Home,236.43,1
+1265,2026-09-14,Asia Pacific,Home,87.24,1
+1266,2026-09-14,North America,Home,271.25,2
+1267,2026-09-14,Latin America,Apparel,66.76,1
+1268,2026-09-14,Asia Pacific,Electronics,959.31,5
+1269,2026-09-14,Europe,Accessories,265.52,3
+1270,2026-09-14,Asia Pacific,Home,393.26,3
+1271,2026-09-14,Asia Pacific,Apparel,430.27,4
+1272,2026-09-14,Latin America,Electronics,302.26,4
+1273,2026-09-15,Europe,Accessories,113.63,1
+1274,2026-09-15,Latin America,Home,224.8,2
+1275,2026-09-15,Europe,Home,296.05,2
+1276,2026-09-15,North America,Apparel,246.31,2
+1277,2026-09-15,Latin America,Accessories,61.05,1
+1278,2026-09-15,North America,Accessories,352.5,3
+1279,2026-09-15,Latin America,Accessories,402.06,4
+1280,2026-09-15,North America,Apparel,149.6,1
+1281,2026-09-15,Europe,Accessories,757.93,5
+1282,2026-09-15,North America,Electronics,625.49,4
+1283,2026-09-15,Latin America,Home,267.28,3
+1284,2026-09-15,Latin America,Home,199.38,3
+1285,2026-09-16,North America,Electronics,754.86,5
+1286,2026-09-16,Europe,Electronics,910.21,4
+1287,2026-09-16,Europe,Accessories,76.81,1
+1288,2026-09-16,Europe,Home,596.63,5
+1289,2026-09-16,Europe,Accessories,619.94,4
+1290,2026-09-16,Latin America,Home,483.4,4
+1291,2026-09-16,Asia Pacific,Apparel,465.28,5
+1292,2026-09-16,Asia Pacific,Accessories,374.35,3
+1293,2026-09-16,Europe,Apparel,500.54,5
+1294,2026-09-16,Europe,Apparel,114.73,1
+1295,2026-09-16,Latin America,Home,100.96,2
+1296,2026-09-16,Asia Pacific,Home,212.24,4
+1297,2026-09-17,Europe,Home,289.64,2
+1298,2026-09-17,Europe,Home,409.18,2
+1299,2026-09-17,Europe,Accessories,420.35,4
+1300,2026-09-17,Asia Pacific,Home,346.02,2
+1301,2026-09-17,North America,Electronics,503.55,4
+1302,2026-09-17,Latin America,Apparel,38.76,1
+1303,2026-09-17,Latin America,Accessories,336.24,3
+1304,2026-09-17,Europe,Apparel,233.73,3
+1305,2026-09-17,North America,Home,746.56,3
+1306,2026-09-17,Asia Pacific,Accessories,49.47,1
+1307,2026-09-17,Asia Pacific,Electronics,432.12,4
+1308,2026-09-17,North America,Home,112.54,1
+1309,2026-09-18,North America,Home,188.88,1
+1310,2026-09-18,North America,Apparel,130.62,2
+1311,2026-09-18,Europe,Home,314.96,2
+1312,2026-09-18,Asia Pacific,Home,84.35,1
+1313,2026-09-18,Latin America,Home,343.67,5
+1314,2026-09-18,Europe,Apparel,43.1,1
+1315,2026-09-18,Latin America,Electronics,980.24,5
+1316,2026-09-18,Latin America,Apparel,252.72,4
+1317,2026-09-18,Asia Pacific,Electronics,697.4,3
+1318,2026-09-18,Asia Pacific,Accessories,211.3,5
+1319,2026-09-18,Latin America,Apparel,136.04,2
+1320,2026-09-18,Latin America,Electronics,281.61,3
+1321,2026-09-19,North America,Apparel,458.85,5
+1322,2026-09-19,North America,Apparel,155.54,2
+1323,2026-09-19,Latin America,Home,173.89,2
+1324,2026-09-19,Asia Pacific,Home,187.57,2
+1325,2026-09-19,Europe,Home,357.42,2
+1326,2026-09-19,Asia Pacific,Accessories,521.42,4
+1327,2026-09-19,Latin America,Home,587.68,4
+1328,2026-09-19,Europe,Home,225.29,2
+1329,2026-09-19,North America,Electronics,1493.57,5
+1330,2026-09-19,Europe,Electronics,148.87,1
+1331,2026-09-19,Asia Pacific,Home,915.16,5
+1332,2026-09-19,Latin America,Electronics,379.24,3
+1333,2026-09-20,Europe,Apparel,153.93,2
+1334,2026-09-20,Europe,Home,937.21,5
+1335,2026-09-20,Asia Pacific,Home,500.95,5
+1336,2026-09-20,Europe,Apparel,100.73,1
+1337,2026-09-20,Latin America,Electronics,1061.05,5
+1338,2026-09-20,North America,Apparel,50.43,1
+1339,2026-09-20,Europe,Accessories,224.71,4
+1340,2026-09-20,North America,Home,490.96,2
+1341,2026-09-20,North America,Home,79.37,1
+1342,2026-09-20,Latin America,Electronics,209.39,1
+1343,2026-09-20,Latin America,Electronics,391.12,5
+1344,2026-09-20,Europe,Electronics,279.65,3
+1345,2026-09-21,Europe,Home,626.08,3
+1346,2026-09-21,Asia Pacific,Electronics,984.42,4
+1347,2026-09-21,Europe,Home,771.11,4
+1348,2026-09-21,Latin America,Electronics,833.83,4
+1349,2026-09-21,North America,Apparel,290.67,3
+1350,2026-09-21,North America,Home,147.31,1
+1351,2026-09-21,Latin America,Apparel,438.91,5
+1352,2026-09-21,Asia Pacific,Home,367.93,3
+1353,2026-09-21,North America,Electronics,1633.53,5
+1354,2026-09-21,Europe,Home,319.68,3
+1355,2026-09-21,Europe,Electronics,346.06,2
+1356,2026-09-21,North America,Home,945.47,5
+1357,2026-09-22,Latin America,Apparel,224.3,3
+1358,2026-09-22,Asia Pacific,Electronics,676.83,4
+1359,2026-09-22,Latin America,Home,183.01,3
+1360,2026-09-22,North America,Accessories,145.01,1
+1361,2026-09-22,Latin America,Apparel,86.09,1
+1362,2026-09-22,Asia Pacific,Apparel,102.98,1
+1363,2026-09-22,Asia Pacific,Home,555.06,5
+1364,2026-09-22,Asia Pacific,Electronics,610.57,5
+1365,2026-09-22,Europe,Accessories,353.66,3
+1366,2026-09-22,Europe,Electronics,929.28,4
+1367,2026-09-22,Europe,Apparel,113.53,1
+1368,2026-09-22,Europe,Home,114.41,1
+1369,2026-09-23,Latin America,Apparel,225.23,5
+1370,2026-09-23,Europe,Electronics,1088.5,5
+1371,2026-09-23,Latin America,Accessories,74.06,1
+1372,2026-09-23,Latin America,Home,262.34,2
+1373,2026-09-23,Latin America,Accessories,551.95,5
+1374,2026-09-23,Europe,Electronics,905.94,3
+1375,2026-09-23,Asia Pacific,Apparel,104.92,3
+1376,2026-09-23,Asia Pacific,Electronics,343.49,2
+1377,2026-09-23,Europe,Electronics,265.55,1
+1378,2026-09-23,Asia Pacific,Electronics,209.78,1
+1379,2026-09-23,North America,Accessories,156.93,1
+1380,2026-09-23,North America,Accessories,364.31,3
+1381,2026-09-24,Asia Pacific,Apparel,332.47,3
+1382,2026-09-24,Asia Pacific,Electronics,529.47,2
+1383,2026-09-24,Latin America,Apparel,68.31,2
+1384,2026-09-24,Europe,Electronics,349.83,2
+1385,2026-09-24,North America,Accessories,929.49,5
+1386,2026-09-24,Asia Pacific,Electronics,723.36,3
+1387,2026-09-24,Asia Pacific,Apparel,194.23,5
+1388,2026-09-24,Asia Pacific,Home,534.65,4
+1389,2026-09-24,North America,Home,400.77,3
+1390,2026-09-24,Europe,Accessories,447.13,4
+1391,2026-09-24,Latin America,Accessories,225.05,2
+1392,2026-09-24,Latin America,Electronics,1058.88,5
+1393,2026-09-25,Latin America,Home,195.26,4
+1394,2026-09-25,North America,Accessories,520.76,4
+1395,2026-09-25,Latin America,Apparel,241.53,3
+1396,2026-09-25,Asia Pacific,Accessories,81.36,1
+1397,2026-09-25,Europe,Apparel,350.18,5
+1398,2026-09-25,Europe,Home,425.85,2
+1399,2026-09-25,North America,Electronics,564.06,2
+1400,2026-09-25,Europe,Electronics,385.33,2
+1401,2026-09-25,North America,Electronics,373.43,1
+1402,2026-09-25,Asia Pacific,Apparel,494.13,5
+1403,2026-09-25,North America,Home,423.66,4
+1404,2026-09-25,North America,Apparel,163.84,2
+1405,2026-09-26,Latin America,Electronics,500.35,3
+1406,2026-09-26,North America,Home,936.27,4
+1407,2026-09-26,North America,Accessories,145.81,2
+1408,2026-09-26,Europe,Home,285.14,3
+1409,2026-09-26,North America,Apparel,607.41,4
+1410,2026-09-26,North America,Home,171.83,1
+1411,2026-09-26,Europe,Accessories,119.01,1
+1412,2026-09-26,North America,Home,641.09,4
+1413,2026-09-26,North America,Electronics,401.16,2
+1414,2026-09-26,Asia Pacific,Electronics,478.24,2
+1415,2026-09-26,Asia Pacific,Electronics,143.58,1
+1416,2026-09-26,North America,Accessories,110.76,1
+1417,2026-09-27,Latin America,Electronics,223.71,2
+1418,2026-09-27,Asia Pacific,Accessories,255.0,3
+1419,2026-09-27,Latin America,Home,384.72,5
+1420,2026-09-27,Latin America,Apparel,127.41,4
+1421,2026-09-27,Latin America,Apparel,140.89,2
+1422,2026-09-27,Europe,Accessories,299.91,2
+1423,2026-09-27,Latin America,Electronics,82.36,1
+1424,2026-09-27,Asia Pacific,Home,295.6,4
+1425,2026-09-27,Latin America,Electronics,233.22,2
+1426,2026-09-27,Latin America,Electronics,281.25,2
+1427,2026-09-27,North America,Electronics,1893.82,5
+1428,2026-09-27,Asia Pacific,Electronics,1056.16,4
+1429,2026-09-28,North America,Accessories,134.32,2
+1430,2026-09-28,North America,Home,353.98,2
+1431,2026-09-28,Latin America,Home,426.86,3
+1432,2026-09-28,Asia Pacific,Electronics,764.03,4
+1433,2026-09-28,Latin America,Apparel,111.16,2
+1434,2026-09-28,North America,Home,635.85,3
+1435,2026-09-28,Asia Pacific,Electronics,1279.71,5
+1436,2026-09-28,Asia Pacific,Home,240.3,2
+1437,2026-09-28,Europe,Home,440.4,3
+1438,2026-09-28,North America,Home,147.01,1
+1439,2026-09-28,Latin America,Apparel,128.44,2
+1440,2026-09-28,North America,Accessories,82.01,1
+1441,2026-09-29,North America,Home,480.12,4
+1442,2026-09-29,Asia Pacific,Home,155.72,1
+1443,2026-09-29,Latin America,Home,533.92,4
+1444,2026-09-29,Europe,Accessories,466.67,3
+1445,2026-09-29,Asia Pacific,Apparel,94.29,1
+1446,2026-09-29,Asia Pacific,Apparel,248.37,4
+1447,2026-09-29,Europe,Accessories,103.69,2
+1448,2026-09-29,Asia Pacific,Apparel,264.9,4
+1449,2026-09-29,North America,Accessories,323.45,4
+1450,2026-09-29,North America,Home,633.12,4
+1451,2026-09-29,North America,Home,1332.84,5
+1452,2026-09-29,Europe,Home,412.96,4
+1453,2026-09-30,Asia Pacific,Accessories,259.7,2
+1454,2026-09-30,North America,Accessories,428.29,4
+1455,2026-09-30,Asia Pacific,Apparel,106.74,1
+1456,2026-09-30,Europe,Apparel,388.98,3
+1457,2026-09-30,Asia Pacific,Accessories,365.59,5
+1458,2026-09-30,Latin America,Electronics,397.38,2
+1459,2026-09-30,Asia Pacific,Apparel,377.79,5
+1460,2026-09-30,Asia Pacific,Electronics,1245.19,5
+1461,2026-09-30,Europe,Accessories,423.15,5
+1462,2026-09-30,North America,Electronics,717.15,2
+1463,2026-09-30,North America,Accessories,344.17,3
+1464,2026-09-30,North America,Accessories,311.35,2
+1465,2026-10-01,Latin America,Apparel,153.45,3
+1466,2026-10-01,Asia Pacific,Apparel,504.37,5
+1467,2026-10-01,Latin America,Accessories,266.03,3
+1468,2026-10-01,Latin America,Electronics,596.06,3
+1469,2026-10-01,North America,Home,343.94,3
+1470,2026-10-01,Europe,Electronics,394.34,2
+1471,2026-10-01,North America,Apparel,434.46,3
+1472,2026-10-01,Latin America,Accessories,222.58,2
+1473,2026-10-01,Latin America,Home,105.81,1
+1474,2026-10-01,Asia Pacific,Electronics,1013.29,4
+1475,2026-10-01,North America,Electronics,537.3,4
+1476,2026-10-01,Latin America,Accessories,131.53,2
+1477,2026-10-02,Latin America,Home,251.38,5
+1478,2026-10-02,Asia Pacific,Electronics,934.37,4
+1479,2026-10-02,North America,Accessories,541.24,4
+1480,2026-10-02,Asia Pacific,Apparel,326.97,5
+1481,2026-10-02,Latin America,Electronics,551.96,3
+1482,2026-10-02,Europe,Electronics,551.07,2
+1483,2026-10-02,North America,Accessories,400.65,4
+1484,2026-10-02,Europe,Apparel,216.23,3
+1485,2026-10-02,Asia Pacific,Home,185.98,1
+1486,2026-10-02,Europe,Electronics,529.69,2
+1487,2026-10-02,Asia Pacific,Electronics,1340.72,5
+1488,2026-10-02,Asia Pacific,Electronics,150.59,1
+1489,2026-10-03,Latin America,Home,388.39,3
+1490,2026-10-03,Asia Pacific,Accessories,330.81,4
+1491,2026-10-03,Asia Pacific,Electronics,561.33,3
+1492,2026-10-03,Europe,Home,404.02,4
+1493,2026-10-03,Latin America,Home,404.35,5
+1494,2026-10-03,Asia Pacific,Accessories,468.59,4
+1495,2026-10-03,Europe,Home,91.37,1
+1496,2026-10-03,Asia Pacific,Accessories,243.09,2
+1497,2026-10-03,Asia Pacific,Home,227.67,3
+1498,2026-10-03,North America,Home,80.04,1
+1499,2026-10-03,North America,Home,630.62,5
+1500,2026-10-03,North America,Apparel,59.63,1
+1501,2026-10-04,Europe,Apparel,277.96,5
+1502,2026-10-04,North America,Electronics,524.38,3
+1503,2026-10-04,Europe,Apparel,521.06,4
+1504,2026-10-04,Europe,Home,90.62,1
+1505,2026-10-04,Latin America,Electronics,204.11,1
+1506,2026-10-04,Latin America,Home,293.84,3
+1507,2026-10-04,Latin America,Home,724.95,5
+1508,2026-10-04,North America,Accessories,337.68,2
+1509,2026-10-04,Latin America,Electronics,110.1,1
+1510,2026-10-04,Asia Pacific,Electronics,276.19,3
+1511,2026-10-04,North America,Electronics,253.49,1
+1512,2026-10-04,Asia Pacific,Home,187.52,3
+1513,2026-10-05,Europe,Electronics,620.82,5
+1514,2026-10-05,Latin America,Apparel,271.16,5
+1515,2026-10-05,Latin America,Electronics,690.56,4
+1516,2026-10-05,Europe,Electronics,302.37,1
+1517,2026-10-05,North America,Accessories,317.85,2
+1518,2026-10-05,Latin America,Apparel,359.92,4
+1519,2026-10-05,Asia Pacific,Accessories,349.86,4
+1520,2026-10-05,North America,Accessories,360.1,2
+1521,2026-10-05,Asia Pacific,Electronics,302.3,3
+1522,2026-10-05,North America,Apparel,362.41,4
+1523,2026-10-05,Europe,Apparel,303.45,5
+1524,2026-10-05,Latin America,Electronics,1067.52,5
+1525,2026-10-06,North America,Home,636.44,3
+1526,2026-10-06,Asia Pacific,Home,356.55,3
+1527,2026-10-06,Latin America,Electronics,308.36,3
+1528,2026-10-06,North America,Electronics,714.51,3
+1529,2026-10-06,Latin America,Electronics,372.44,4
+1530,2026-10-06,North America,Apparel,126.02,1
+1531,2026-10-06,North America,Home,436.8,3
+1532,2026-10-06,North America,Home,477.26,3
+1533,2026-10-06,Asia Pacific,Apparel,506.65,5
+1534,2026-10-06,Latin America,Accessories,418.98,5
+1535,2026-10-06,Europe,Apparel,390.86,3
+1536,2026-10-06,Europe,Accessories,560.22,4
+1537,2026-10-07,Asia Pacific,Electronics,432.14,5
+1538,2026-10-07,North America,Electronics,836.83,3
+1539,2026-10-07,North America,Electronics,985.57,4
+1540,2026-10-07,Asia Pacific,Home,749.97,5
+1541,2026-10-07,Asia Pacific,Accessories,334.19,3
+1542,2026-10-07,Europe,Apparel,168.45,3
+1543,2026-10-07,North America,Accessories,337.54,5
+1544,2026-10-07,Latin America,Apparel,57.54,2
+1545,2026-10-07,Europe,Accessories,159.14,1
+1546,2026-10-07,Asia Pacific,Electronics,1248.24,5
+1547,2026-10-07,Latin America,Home,52.63,1
+1548,2026-10-07,North America,Apparel,284.47,3
+1549,2026-10-08,North America,Accessories,352.65,3
+1550,2026-10-08,Europe,Electronics,307.37,3
+1551,2026-10-08,Europe,Apparel,40.95,1
+1552,2026-10-08,Latin America,Accessories,318.28,5
+1553,2026-10-08,North America,Accessories,181.51,2
+1554,2026-10-08,Latin America,Apparel,169.85,4
+1555,2026-10-08,Latin America,Electronics,235.21,2
+1556,2026-10-08,North America,Electronics,608.91,3
+1557,2026-10-08,Latin America,Electronics,420.28,3
+1558,2026-10-08,Europe,Electronics,388.4,2
+1559,2026-10-08,Asia Pacific,Home,489.68,5
+1560,2026-10-08,Latin America,Apparel,229.9,5
+1561,2026-10-09,Latin America,Accessories,231.64,5
+1562,2026-10-09,Asia Pacific,Accessories,510.3,4
+1563,2026-10-09,Asia Pacific,Electronics,431.19,3
+1564,2026-10-09,North America,Apparel,462.44,4
+1565,2026-10-09,Europe,Apparel,317.0,5
+1566,2026-10-09,Latin America,Electronics,373.0,5
+1567,2026-10-09,North America,Home,262.61,1
+1568,2026-10-09,Asia Pacific,Accessories,435.38,4
+1569,2026-10-09,Europe,Apparel,586.06,5
+1570,2026-10-09,Latin America,Apparel,55.83,1
+1571,2026-10-09,Europe,Accessories,636.13,4
+1572,2026-10-09,North America,Apparel,48.95,1
+1573,2026-10-10,Asia Pacific,Apparel,178.29,2
+1574,2026-10-10,Europe,Accessories,470.88,4
+1575,2026-10-10,Europe,Apparel,152.31,2
+1576,2026-10-10,Asia Pacific,Electronics,389.71,2
+1577,2026-10-10,Europe,Electronics,233.7,1
+1578,2026-10-10,North America,Apparel,411.9,3
+1579,2026-10-10,Asia Pacific,Electronics,519.52,3
+1580,2026-10-10,Asia Pacific,Home,128.67,1
+1581,2026-10-10,North America,Apparel,318.38,2
+1582,2026-10-10,Europe,Electronics,151.82,1
+1583,2026-10-10,North America,Electronics,332.67,1
+1584,2026-10-10,Asia Pacific,Electronics,1075.83,5
+1585,2026-10-11,Latin America,Electronics,370.16,2
+1586,2026-10-11,Latin America,Accessories,60.39,1
+1587,2026-10-11,Asia Pacific,Accessories,272.79,2
+1588,2026-10-11,Latin America,Apparel,86.85,2
+1589,2026-10-11,North America,Electronics,1255.58,4
+1590,2026-10-11,Asia Pacific,Home,260.0,3
+1591,2026-10-11,Asia Pacific,Home,162.8,1
+1592,2026-10-11,Asia Pacific,Apparel,421.51,5
+1593,2026-10-11,Latin America,Electronics,404.47,2
+1594,2026-10-11,Asia Pacific,Electronics,488.23,2
+1595,2026-10-11,Europe,Home,766.24,4
+1596,2026-10-11,Asia Pacific,Apparel,262.82,4
+1597,2026-10-12,Asia Pacific,Electronics,663.77,3
+1598,2026-10-12,Latin America,Electronics,176.69,1
+1599,2026-10-12,Europe,Accessories,270.34,2
+1600,2026-10-12,Asia Pacific,Accessories,279.38,5
+1601,2026-10-12,Europe,Apparel,219.63,4
+1602,2026-10-12,North America,Electronics,1174.43,5
+1603,2026-10-12,North America,Electronics,370.86,1
+1604,2026-10-12,Asia Pacific,Home,247.12,2
+1605,2026-10-12,Latin America,Electronics,625.38,5
+1606,2026-10-12,Latin America,Apparel,85.57,1
+1607,2026-10-12,Asia Pacific,Electronics,408.75,4
+1608,2026-10-12,North America,Apparel,417.03,3
+1609,2026-10-13,Europe,Electronics,756.5,3
+1610,2026-10-13,Latin America,Electronics,75.84,1
+1611,2026-10-13,Asia Pacific,Electronics,493.26,5
+1612,2026-10-13,Latin America,Home,89.7,1
+1613,2026-10-13,Europe,Electronics,931.32,3
+1614,2026-10-13,North America,Apparel,218.31,2
+1615,2026-10-13,Latin America,Home,53.44,1
+1616,2026-10-13,Europe,Home,142.93,2
+1617,2026-10-13,Latin America,Home,116.64,2
+1618,2026-10-13,North America,Accessories,231.25,2
+1619,2026-10-13,North America,Accessories,263.68,2
+1620,2026-10-13,Asia Pacific,Apparel,181.85,5
+1621,2026-10-14,Latin America,Accessories,584.28,5
+1622,2026-10-14,Asia Pacific,Apparel,323.84,3
+1623,2026-10-14,Latin America,Apparel,259.46,3
+1624,2026-10-14,North America,Electronics,400.29,1
+1625,2026-10-14,Asia Pacific,Home,172.43,1
+1626,2026-10-14,North America,Apparel,435.32,3
+1627,2026-10-14,Latin America,Electronics,217.66,1
+1628,2026-10-14,North America,Apparel,594.44,4
+1629,2026-10-14,Latin America,Accessories,343.01,3
+1630,2026-10-14,North America,Electronics,807.71,3
+1631,2026-10-14,Europe,Accessories,192.68,4
+1632,2026-10-14,Europe,Accessories,442.96,5
+1633,2026-10-15,Latin America,Home,152.29,2
+1634,2026-10-15,North America,Apparel,672.59,5
+1635,2026-10-15,Latin America,Apparel,95.22,3
+1636,2026-10-15,Asia Pacific,Accessories,94.45,1
+1637,2026-10-15,Latin America,Accessories,152.95,3
+1638,2026-10-15,Europe,Accessories,275.15,3
+1639,2026-10-15,Asia Pacific,Accessories,172.28,4
+1640,2026-10-15,Latin America,Accessories,164.04,3
+1641,2026-10-15,North America,Electronics,309.87,2
+1642,2026-10-15,Asia Pacific,Home,549.52,3
+1643,2026-10-15,Asia Pacific,Electronics,1280.06,5
+1644,2026-10-15,Latin America,Accessories,540.6,5
+1645,2026-10-16,North America,Apparel,443.81,4
+1646,2026-10-16,Latin America,Apparel,270.15,4
+1647,2026-10-16,Europe,Electronics,880.88,3
+1648,2026-10-16,Latin America,Home,501.03,4
+1649,2026-10-16,Asia Pacific,Electronics,198.1,1
+1650,2026-10-16,Europe,Accessories,140.55,1
+1651,2026-10-16,Europe,Electronics,213.9,1
+1652,2026-10-16,North America,Home,315.33,3
+1653,2026-10-16,Latin America,Home,712.73,5
+1654,2026-10-16,Asia Pacific,Home,186.68,2
+1655,2026-10-16,Asia Pacific,Accessories,377.21,3
+1656,2026-10-16,North America,Home,1399.64,5
+1657,2026-10-17,Europe,Apparel,598.92,5
+1658,2026-10-17,Asia Pacific,Home,754.71,4
+1659,2026-10-17,Asia Pacific,Accessories,419.32,3
+1660,2026-10-17,North America,Accessories,975.4,5
+1661,2026-10-17,Asia Pacific,Accessories,409.52,4
+1662,2026-10-17,Europe,Electronics,719.13,3
+1663,2026-10-17,Europe,Apparel,313.43,5
+1664,2026-10-17,Asia Pacific,Electronics,136.66,1
+1665,2026-10-17,Asia Pacific,Home,458.43,4
+1666,2026-10-17,Latin America,Electronics,302.22,4
+1667,2026-10-17,Asia Pacific,Home,278.93,5
+1668,2026-10-17,Latin America,Accessories,94.68,2
+1669,2026-10-18,Asia Pacific,Electronics,902.16,5
+1670,2026-10-18,North America,Accessories,810.07,4
+1671,2026-10-18,Asia Pacific,Accessories,575.31,4
+1672,2026-10-18,North America,Electronics,758.98,2
+1673,2026-10-18,Europe,Home,914.73,5
+1674,2026-10-18,Europe,Accessories,265.17,2
+1675,2026-10-18,Latin America,Home,571.76,5
+1676,2026-10-18,North America,Electronics,1366.48,5
+1677,2026-10-18,Asia Pacific,Accessories,158.9,2
+1678,2026-10-18,Asia Pacific,Accessories,316.56,3
+1679,2026-10-18,Asia Pacific,Accessories,451.65,5
+1680,2026-10-18,Latin America,Apparel,159.43,2
+1681,2026-10-19,North America,Home,661.41,3
+1682,2026-10-19,Latin America,Electronics,456.5,5
+1683,2026-10-19,Asia Pacific,Apparel,192.02,2
+1684,2026-10-19,Asia Pacific,Apparel,106.0,1
+1685,2026-10-19,North America,Home,1385.13,5
+1686,2026-10-19,Latin America,Apparel,119.26,4
+1687,2026-10-19,Europe,Electronics,204.58,1
+1688,2026-10-19,North America,Apparel,155.77,1
+1689,2026-10-19,North America,Accessories,312.55,2
+1690,2026-10-19,Latin America,Accessories,217.19,4
+1691,2026-10-19,Latin America,Accessories,452.76,5
+1692,2026-10-19,Europe,Accessories,218.41,4
+1693,2026-10-20,Asia Pacific,Electronics,326.5,2
+1694,2026-10-20,Latin America,Electronics,244.84,3
+1695,2026-10-20,North America,Apparel,382.2,5
+1696,2026-10-20,North America,Electronics,344.45,2
+1697,2026-10-20,Asia Pacific,Apparel,357.36,3
+1698,2026-10-20,Europe,Home,306.59,2
+1699,2026-10-20,Asia Pacific,Electronics,1395.34,5
+1700,2026-10-20,North America,Home,361.52,2
+1701,2026-10-20,Europe,Accessories,244.33,2
+1702,2026-10-20,Latin America,Electronics,159.18,2
+1703,2026-10-20,North America,Apparel,146.5,1
+1704,2026-10-20,Latin America,Accessories,111.55,3
+1705,2026-10-21,Latin America,Accessories,117.32,2
+1706,2026-10-21,North America,Accessories,67.11,1
+1707,2026-10-21,North America,Electronics,1159.86,3
+1708,2026-10-21,Asia Pacific,Apparel,269.18,4
+1709,2026-10-21,Asia Pacific,Accessories,43.95,1
+1710,2026-10-21,North America,Home,848.21,5
+1711,2026-10-21,Latin America,Home,285.83,3
+1712,2026-10-21,Asia Pacific,Apparel,541.77,5
+1713,2026-10-21,Latin America,Accessories,114.02,1
+1714,2026-10-21,North America,Apparel,344.31,2
+1715,2026-10-21,Asia Pacific,Apparel,342.26,3
+1716,2026-10-21,Europe,Accessories,223.76,3
+1717,2026-10-22,North America,Apparel,172.76,3
+1718,2026-10-22,North America,Home,786.77,5
+1719,2026-10-22,Asia Pacific,Electronics,550.1,3
+1720,2026-10-22,North America,Electronics,444.44,3
+1721,2026-10-22,North America,Electronics,471.9,2
+1722,2026-10-22,Asia Pacific,Electronics,1303.15,5
+1723,2026-10-22,North America,Home,1001.62,5
+1724,2026-10-22,Europe,Electronics,393.18,2
+1725,2026-10-22,North America,Apparel,151.54,2
+1726,2026-10-22,North America,Apparel,144.68,1
+1727,2026-10-22,Europe,Apparel,545.32,4
+1728,2026-10-22,Europe,Apparel,600.96,5
+1729,2026-10-23,Europe,Home,196.13,1
+1730,2026-10-23,Latin America,Electronics,512.27,4
+1731,2026-10-23,Latin America,Accessories,160.32,2
+1732,2026-10-23,Latin America,Apparel,87.03,1
+1733,2026-10-23,Europe,Apparel,294.08,5
+1734,2026-10-23,Europe,Electronics,645.61,2
+1735,2026-10-23,Asia Pacific,Accessories,371.21,5
+1736,2026-10-23,Asia Pacific,Electronics,357.03,3
+1737,2026-10-23,North America,Apparel,666.43,5
+1738,2026-10-23,Asia Pacific,Electronics,705.69,4
+1739,2026-10-23,North America,Apparel,59.1,1
+1740,2026-10-23,Asia Pacific,Accessories,506.53,4
+1741,2026-10-24,Asia Pacific,Apparel,93.42,1
+1742,2026-10-24,North America,Home,490.89,2
+1743,2026-10-24,North America,Apparel,156.42,2
+1744,2026-10-24,Europe,Home,160.82,1
+1745,2026-10-24,Asia Pacific,Home,73.4,1
+1746,2026-10-24,North America,Electronics,367.64,3
+1747,2026-10-24,North America,Electronics,230.48,1
+1748,2026-10-24,Latin America,Home,346.9,5
+1749,2026-10-24,North America,Home,413.12,4
+1750,2026-10-24,North America,Home,297.1,2
+1751,2026-10-24,Latin America,Apparel,202.78,3
+1752,2026-10-24,North America,Apparel,87.81,1
+1753,2026-10-25,Asia Pacific,Accessories,184.38,4
+1754,2026-10-25,Europe,Home,182.51,1
+1755,2026-10-25,Europe,Electronics,980.22,3
+1756,2026-10-25,Asia Pacific,Electronics,646.16,3
+1757,2026-10-25,Latin America,Apparel,203.48,5
+1758,2026-10-25,Asia Pacific,Electronics,185.62,1
+1759,2026-10-25,Europe,Electronics,415.99,2
+1760,2026-10-25,North America,Accessories,403.44,5
+1761,2026-10-25,Europe,Electronics,544.21,2
+1762,2026-10-25,Latin America,Accessories,88.72,1
+1763,2026-10-25,Latin America,Electronics,633.71,4
+1764,2026-10-25,Europe,Accessories,295.61,2
+1765,2026-10-26,North America,Home,226.23,2
+1766,2026-10-26,Asia Pacific,Accessories,83.95,1
+1767,2026-10-26,Latin America,Home,344.41,4
+1768,2026-10-26,Asia Pacific,Apparel,206.97,4
+1769,2026-10-26,Europe,Accessories,490.24,3
+1770,2026-10-26,Europe,Electronics,845.92,4
+1771,2026-10-26,Europe,Accessories,603.99,5
+1772,2026-10-26,North America,Home,324.13,2
+1773,2026-10-26,Europe,Accessories,302.41,2
+1774,2026-10-26,Latin America,Accessories,73.09,1
+1775,2026-10-26,North America,Apparel,278.79,2
+1776,2026-10-26,Latin America,Apparel,119.94,2
+1777,2026-10-27,Latin America,Home,587.52,5
+1778,2026-10-27,North America,Electronics,366.93,3
+1779,2026-10-27,Asia Pacific,Accessories,354.13,4
+1780,2026-10-27,North America,Home,469.58,5
+1781,2026-10-27,Latin America,Electronics,422.26,4
+1782,2026-10-27,Europe,Electronics,608.81,5
+1783,2026-10-27,North America,Accessories,139.04,1
+1784,2026-10-27,Asia Pacific,Apparel,345.21,4
+1785,2026-10-27,Asia Pacific,Home,180.25,1
+1786,2026-10-27,Asia Pacific,Apparel,599.01,5
+1787,2026-10-27,North America,Accessories,352.92,2
+1788,2026-10-27,Asia Pacific,Accessories,152.96,3
+1789,2026-10-28,Asia Pacific,Apparel,213.52,4
+1790,2026-10-28,Asia Pacific,Home,106.27,1
+1791,2026-10-28,Europe,Accessories,606.43,4
+1792,2026-10-28,Europe,Apparel,207.81,3
+1793,2026-10-28,Latin America,Accessories,205.31,3
+1794,2026-10-28,Latin America,Apparel,210.24,4
+1795,2026-10-28,Europe,Apparel,122.95,2
+1796,2026-10-28,Europe,Accessories,268.25,2
+1797,2026-10-28,Latin America,Electronics,80.52,1
+1798,2026-10-28,Asia Pacific,Home,584.06,5
+1799,2026-10-28,North America,Apparel,498.91,3
+1800,2026-10-28,Asia Pacific,Home,661.14,4
+1801,2026-10-29,Europe,Electronics,273.28,1
+1802,2026-10-29,Asia Pacific,Accessories,100.89,2
+1803,2026-10-29,North America,Apparel,178.85,3
+1804,2026-10-29,Asia Pacific,Accessories,340.36,3
+1805,2026-10-29,Europe,Apparel,239.45,3
+1806,2026-10-29,Asia Pacific,Accessories,383.04,3
+1807,2026-10-29,Europe,Electronics,774.55,3
+1808,2026-10-29,Latin America,Home,72.3,1
+1809,2026-10-29,Asia Pacific,Apparel,106.94,1
+1810,2026-10-29,Asia Pacific,Accessories,394.76,5
+1811,2026-10-29,Latin America,Accessories,156.94,4
+1812,2026-10-29,Asia Pacific,Apparel,65.6,1
+1813,2026-10-30,Latin America,Electronics,315.53,3
+1814,2026-10-30,North America,Electronics,397.53,3
+1815,2026-10-30,Europe,Electronics,949.89,4
+1816,2026-10-30,North America,Electronics,295.86,1
+1817,2026-10-30,Asia Pacific,Electronics,220.22,1
+1818,2026-10-30,Latin America,Apparel,91.58,3
+1819,2026-10-30,Asia Pacific,Electronics,311.93,3
+1820,2026-10-30,Asia Pacific,Home,66.01,1
+1821,2026-10-30,Asia Pacific,Apparel,79.56,1
+1822,2026-10-30,North America,Apparel,203.21,3
+1823,2026-10-30,Latin America,Apparel,108.96,2
+1824,2026-10-30,Latin America,Home,288.56,2
+1825,2026-10-31,Europe,Apparel,276.02,2
+1826,2026-10-31,Europe,Electronics,1014.76,5
+1827,2026-10-31,Europe,Accessories,505.03,3
+1828,2026-10-31,Asia Pacific,Home,192.07,2
+1829,2026-10-31,Latin America,Home,456.04,3
+1830,2026-10-31,North America,Electronics,705.4,2
+1831,2026-10-31,Asia Pacific,Apparel,339.67,3
+1832,2026-10-31,Europe,Home,568.31,5
+1833,2026-10-31,Asia Pacific,Home,358.91,2
+1834,2026-10-31,Asia Pacific,Home,816.01,5
+1835,2026-10-31,Europe,Apparel,261.59,3
+1836,2026-10-31,North America,Electronics,134.06,1
+1837,2026-11-01,North America,Home,465.8,4
+1838,2026-11-01,Asia Pacific,Electronics,485.3,3
+1839,2026-11-01,Asia Pacific,Electronics,509.26,4
+1840,2026-11-01,North America,Electronics,1018.75,5
+1841,2026-11-01,Latin America,Accessories,118.39,1
+1842,2026-11-01,Latin America,Home,48.4,1
+1843,2026-11-01,Asia Pacific,Home,112.97,1
+1844,2026-11-01,North America,Accessories,111.93,1
+1845,2026-11-01,Asia Pacific,Home,191.5,2
+1846,2026-11-01,Europe,Electronics,1333.29,5
+1847,2026-11-01,Asia Pacific,Apparel,107.04,2
+1848,2026-11-01,Latin America,Home,423.07,3
+1849,2026-11-02,Asia Pacific,Apparel,194.63,3
+1850,2026-11-02,North America,Electronics,1103.14,3
+1851,2026-11-02,Asia Pacific,Electronics,499.68,3
+1852,2026-11-02,Asia Pacific,Home,976.55,5
+1853,2026-11-02,Asia Pacific,Apparel,94.06,2
+1854,2026-11-02,Asia Pacific,Home,174.6,1
+1855,2026-11-02,Latin America,Electronics,139.31,1
+1856,2026-11-02,Latin America,Electronics,236.81,3
+1857,2026-11-02,Europe,Accessories,142.63,1
+1858,2026-11-02,Asia Pacific,Apparel,120.38,2
+1859,2026-11-02,Latin America,Accessories,259.35,3
+1860,2026-11-02,Asia Pacific,Apparel,327.05,3
+1861,2026-11-03,Europe,Accessories,495.52,3
+1862,2026-11-03,Latin America,Apparel,215.98,3
+1863,2026-11-03,North America,Accessories,79.76,1
+1864,2026-11-03,Asia Pacific,Home,115.18,1
+1865,2026-11-03,Asia Pacific,Electronics,211.55,1
+1866,2026-11-03,Europe,Electronics,552.09,5
+1867,2026-11-03,North America,Accessories,297.15,2
+1868,2026-11-03,Asia Pacific,Accessories,294.69,5
+1869,2026-11-03,Europe,Accessories,215.87,2
+1870,2026-11-03,Latin America,Electronics,184.35,1
+1871,2026-11-03,Europe,Home,873.95,4
+1872,2026-11-03,North America,Accessories,62.81,1
+1873,2026-11-04,North America,Accessories,365.43,3
+1874,2026-11-04,Asia Pacific,Home,590.7,3
+1875,2026-11-04,Asia Pacific,Electronics,610.47,4
+1876,2026-11-04,North America,Accessories,291.88,4
+1877,2026-11-04,North America,Apparel,140.28,1
+1878,2026-11-04,Latin America,Apparel,222.99,3
+1879,2026-11-04,Latin America,Apparel,122.17,3
+1880,2026-11-04,Asia Pacific,Accessories,370.9,4
+1881,2026-11-04,Asia Pacific,Accessories,172.87,2
+1882,2026-11-04,North America,Apparel,266.71,2
+1883,2026-11-04,North America,Accessories,1001.91,5
+1884,2026-11-04,Europe,Home,327.5,2
+1885,2026-11-05,Asia Pacific,Home,187.06,1
+1886,2026-11-05,Europe,Home,956.57,5
+1887,2026-11-05,North America,Accessories,176.55,2
+1888,2026-11-05,North America,Home,534.04,3
+1889,2026-11-05,Latin America,Electronics,584.02,4
+1890,2026-11-05,Europe,Accessories,274.91,2
+1891,2026-11-05,Europe,Accessories,693.08,4
+1892,2026-11-05,Latin America,Accessories,121.32,1
+1893,2026-11-05,Europe,Electronics,899.25,5
+1894,2026-11-05,North America,Apparel,297.61,3
+1895,2026-11-05,North America,Apparel,289.59,3
+1896,2026-11-05,Latin America,Accessories,310.29,4
+1897,2026-11-06,Latin America,Home,442.44,4
+1898,2026-11-06,Latin America,Home,302.57,2
+1899,2026-11-06,Latin America,Apparel,110.82,2
+1900,2026-11-06,Europe,Home,307.3,2
+1901,2026-11-06,Asia Pacific,Home,233.42,4
+1902,2026-11-06,Asia Pacific,Apparel,111.29,1
+1903,2026-11-06,Asia Pacific,Apparel,306.39,5
+1904,2026-11-06,Latin America,Home,249.13,4
+1905,2026-11-06,Europe,Apparel,310.49,3
+1906,2026-11-06,Europe,Accessories,404.56,3
+1907,2026-11-06,Asia Pacific,Apparel,190.91,3
+1908,2026-11-06,Latin America,Electronics,465.03,4
+1909,2026-11-07,Europe,Accessories,280.95,3
+1910,2026-11-07,Latin America,Home,546.84,5
+1911,2026-11-07,Europe,Accessories,669.78,5
+1912,2026-11-07,Asia Pacific,Accessories,323.28,4
+1913,2026-11-07,Europe,Electronics,1259.84,5
+1914,2026-11-07,North America,Apparel,382.41,4
+1915,2026-11-07,Europe,Electronics,964.41,5
+1916,2026-11-07,North America,Apparel,127.79,2
+1917,2026-11-07,North America,Apparel,307.2,4
+1918,2026-11-07,Europe,Apparel,212.1,2
+1919,2026-11-07,Latin America,Accessories,102.59,2
+1920,2026-11-07,Latin America,Apparel,147.24,4
+1921,2026-11-08,Europe,Apparel,644.2,5
+1922,2026-11-08,Latin America,Accessories,38.5,1
+1923,2026-11-08,Latin America,Home,73.72,1
+1924,2026-11-08,Latin America,Accessories,191.78,3
+1925,2026-11-08,North America,Home,688.16,4
+1926,2026-11-08,Europe,Apparel,126.21,1
+1927,2026-11-08,Latin America,Home,316.65,3
+1928,2026-11-08,North America,Apparel,350.78,5
+1929,2026-11-08,Latin America,Home,119.74,2
+1930,2026-11-08,Asia Pacific,Home,193.52,1
+1931,2026-11-08,Europe,Apparel,258.53,5
+1932,2026-11-08,Latin America,Electronics,408.34,3
+1933,2026-11-09,North America,Apparel,505.82,3
+1934,2026-11-09,North America,Home,689.98,3
+1935,2026-11-09,Asia Pacific,Apparel,182.55,3
+1936,2026-11-09,Latin America,Accessories,139.53,3
+1937,2026-11-09,North America,Apparel,64.64,1
+1938,2026-11-09,Latin America,Electronics,153.83,1
+1939,2026-11-09,North America,Home,1055.28,4
+1940,2026-11-09,North America,Home,196.4,1
+1941,2026-11-09,Asia Pacific,Apparel,396.79,4
+1942,2026-11-09,Asia Pacific,Home,357.03,2
+1943,2026-11-09,Latin America,Home,312.4,3
+1944,2026-11-09,Latin America,Accessories,75.66,1
+1945,2026-11-10,Asia Pacific,Accessories,476.17,4
+1946,2026-11-10,Europe,Accessories,417.83,3
+1947,2026-11-10,Latin America,Accessories,314.02,4
+1948,2026-11-10,Latin America,Apparel,64.14,2
+1949,2026-11-10,Europe,Accessories,371.84,3
+1950,2026-11-10,Europe,Electronics,1205.51,5
+1951,2026-11-10,Latin America,Apparel,275.32,4
+1952,2026-11-10,Europe,Electronics,660.1,4
+1953,2026-11-10,North America,Home,248.76,1
+1954,2026-11-10,Europe,Apparel,121.29,2
+1955,2026-11-10,Latin America,Apparel,202.82,5
+1956,2026-11-10,Europe,Electronics,1157.34,5
+1957,2026-11-11,Latin America,Accessories,218.38,5
+1958,2026-11-11,Europe,Electronics,1000.0,4
+1959,2026-11-11,Asia Pacific,Home,815.18,4
+1960,2026-11-11,North America,Home,499.98,2
+1961,2026-11-11,Europe,Home,222.34,1
+1962,2026-11-11,Asia Pacific,Electronics,729.81,3
+1963,2026-11-11,Latin America,Electronics,78.47,1
+1964,2026-11-11,Europe,Apparel,311.93,4
+1965,2026-11-11,Asia Pacific,Accessories,112.74,2
+1966,2026-11-11,Latin America,Apparel,93.15,3
+1967,2026-11-11,Latin America,Apparel,198.37,4
+1968,2026-11-11,Latin America,Electronics,408.48,2
+1969,2026-11-12,Latin America,Apparel,160.68,5
+1970,2026-11-12,Europe,Accessories,265.8,2
+1971,2026-11-12,Asia Pacific,Home,307.83,2
+1972,2026-11-12,Europe,Electronics,559.12,4
+1973,2026-11-12,Europe,Electronics,260.56,1
+1974,2026-11-12,Asia Pacific,Home,273.2,3
+1975,2026-11-12,Latin America,Electronics,178.78,1
+1976,2026-11-12,Asia Pacific,Electronics,260.85,1
+1977,2026-11-12,North America,Accessories,400.75,2
+1978,2026-11-12,Asia Pacific,Home,531.54,3
+1979,2026-11-12,Asia Pacific,Electronics,1030.0,5
+1980,2026-11-12,Asia Pacific,Accessories,184.13,4
+1981,2026-11-13,Asia Pacific,Apparel,269.09,4
+1982,2026-11-13,Asia Pacific,Home,499.75,3
+1983,2026-11-13,North America,Home,287.98,3
+1984,2026-11-13,Europe,Accessories,694.58,5
+1985,2026-11-13,North America,Home,205.14,1
+1986,2026-11-13,Europe,Apparel,137.79,3
+1987,2026-11-13,Europe,Apparel,44.03,1
+1988,2026-11-13,North America,Home,294.31,2
+1989,2026-11-13,Asia Pacific,Accessories,88.42,1
+1990,2026-11-13,Europe,Accessories,157.32,2
+1991,2026-11-13,North America,Accessories,383.37,5
+1992,2026-11-13,North America,Accessories,166.07,1
+1993,2026-11-14,Europe,Electronics,195.55,1
+1994,2026-11-14,North America,Electronics,1767.32,5
+1995,2026-11-14,Europe,Electronics,639.29,5
+1996,2026-11-14,Latin America,Home,265.72,3
+1997,2026-11-14,Latin America,Apparel,96.41,1
+1998,2026-11-14,Latin America,Apparel,420.0,5
+1999,2026-11-14,North America,Home,438.17,5
+2000,2026-11-14,Latin America,Home,296.15,2
+2001,2026-11-14,Europe,Accessories,326.57,2
+2002,2026-11-14,Latin America,Home,216.78,4
+2003,2026-11-14,Europe,Apparel,230.06,3
+2004,2026-11-14,Latin America,Home,304.89,5
+2005,2026-11-15,Latin America,Home,141.79,1
+2006,2026-11-15,Asia Pacific,Home,441.95,5
+2007,2026-11-15,Europe,Accessories,666.29,5
+2008,2026-11-15,Europe,Apparel,474.95,5
+2009,2026-11-15,Asia Pacific,Accessories,361.94,5
+2010,2026-11-15,Asia Pacific,Apparel,98.28,1
+2011,2026-11-15,North America,Electronics,631.32,4
+2012,2026-11-15,Asia Pacific,Home,128.11,1
+2013,2026-11-15,North America,Apparel,538.38,3
+2014,2026-11-15,North America,Electronics,1276.7,4
+2015,2026-11-15,Asia Pacific,Electronics,274.99,1
+2016,2026-11-15,Latin America,Electronics,572.23,4
+2017,2026-11-16,Latin America,Accessories,101.62,1
+2018,2026-11-16,Latin America,Electronics,452.58,2
+2019,2026-11-16,Asia Pacific,Accessories,240.21,4
+2020,2026-11-16,North America,Apparel,458.56,5
+2021,2026-11-16,Europe,Electronics,678.8,2
+2022,2026-11-16,Europe,Home,667.56,5
+2023,2026-11-16,Asia Pacific,Apparel,361.21,3
+2024,2026-11-16,Asia Pacific,Accessories,612.15,4
+2025,2026-11-16,Asia Pacific,Home,674.98,4
+2026,2026-11-16,Latin America,Apparel,305.42,4
+2027,2026-11-16,Asia Pacific,Home,415.82,4
+2028,2026-11-16,North America,Electronics,787.52,5
+2029,2026-11-17,Europe,Apparel,89.48,2
+2030,2026-11-17,Europe,Home,466.53,2
+2031,2026-11-17,Latin America,Accessories,359.52,4
+2032,2026-11-17,Asia Pacific,Apparel,190.58,3
+2033,2026-11-17,Asia Pacific,Accessories,302.91,5
+2034,2026-11-17,Asia Pacific,Electronics,779.72,3
+2035,2026-11-17,Europe,Home,590.77,3
+2036,2026-11-17,Asia Pacific,Apparel,161.94,2
+2037,2026-11-17,North America,Accessories,326.42,2
+2038,2026-11-17,North America,Electronics,1262.39,3
+2039,2026-11-17,Europe,Electronics,249.69,1
+2040,2026-11-17,North America,Home,687.01,3
+2041,2026-11-18,North America,Home,403.57,4
+2042,2026-11-18,North America,Accessories,792.5,5
+2043,2026-11-18,Latin America,Electronics,673.94,5
+2044,2026-11-18,North America,Home,238.98,1
+2045,2026-11-18,Europe,Home,642.91,3
+2046,2026-11-18,North America,Electronics,834.53,4
+2047,2026-11-18,Europe,Electronics,338.38,2
+2048,2026-11-18,North America,Apparel,470.96,3
+2049,2026-11-18,Asia Pacific,Electronics,1098.85,4
+2050,2026-11-18,Asia Pacific,Home,910.51,5
+2051,2026-11-18,North America,Accessories,321.49,2
+2052,2026-11-18,North America,Electronics,1599.96,4
+2053,2026-11-19,Latin America,Apparel,121.18,3
+2054,2026-11-19,Europe,Electronics,693.19,5
+2055,2026-11-19,Europe,Home,434.18,2
+2056,2026-11-19,Asia Pacific,Electronics,94.06,1
+2057,2026-11-19,Europe,Electronics,343.0,2
+2058,2026-11-19,Asia Pacific,Accessories,184.56,3
+2059,2026-11-19,Europe,Home,431.76,3
+2060,2026-11-19,Europe,Apparel,237.79,3
+2061,2026-11-19,North America,Apparel,301.59,2
+2062,2026-11-19,North America,Home,167.29,1
+2063,2026-11-19,Europe,Accessories,580.6,5
+2064,2026-11-19,Asia Pacific,Accessories,295.64,2
+2065,2026-11-20,Europe,Apparel,633.66,5
+2066,2026-11-20,Latin America,Accessories,328.65,3
+2067,2026-11-20,North America,Electronics,341.91,1
+2068,2026-11-20,North America,Apparel,354.05,4
+2069,2026-11-20,Europe,Apparel,455.53,4
+2070,2026-11-20,Latin America,Accessories,40.03,1
+2071,2026-11-20,Asia Pacific,Apparel,324.38,3
+2072,2026-11-20,Europe,Electronics,475.42,3
+2073,2026-11-20,North America,Home,550.97,2
+2074,2026-11-20,Asia Pacific,Electronics,646.79,5
+2075,2026-11-20,North America,Home,264.93,2
+2076,2026-11-20,Latin America,Apparel,89.88,1
+2077,2026-11-21,North America,Home,945.15,4
+2078,2026-11-21,North America,Apparel,57.48,1
+2079,2026-11-21,Asia Pacific,Accessories,72.55,1
+2080,2026-11-21,Europe,Electronics,821.85,3
+2081,2026-11-21,Europe,Apparel,163.35,2
+2082,2026-11-21,North America,Apparel,305.21,3
+2083,2026-11-21,Europe,Apparel,508.9,4
+2084,2026-11-21,North America,Accessories,404.53,4
+2085,2026-11-21,Latin America,Apparel,290.49,4
+2086,2026-11-21,Latin America,Electronics,550.61,3
+2087,2026-11-21,Asia Pacific,Home,505.14,4
+2088,2026-11-21,North America,Accessories,469.41,3
+2089,2026-11-22,Asia Pacific,Apparel,223.42,3
+2090,2026-11-22,Asia Pacific,Accessories,159.66,3
+2091,2026-11-22,Latin America,Apparel,62.93,1
+2092,2026-11-22,Latin America,Home,154.49,2
+2093,2026-11-22,Europe,Apparel,176.62,3
+2094,2026-11-22,Asia Pacific,Electronics,974.23,4
+2095,2026-11-22,Latin America,Home,92.05,1
+2096,2026-11-22,Latin America,Accessories,39.67,1
+2097,2026-11-22,Latin America,Electronics,390.09,4
+2098,2026-11-22,Latin America,Home,101.5,2
+2099,2026-11-22,Europe,Accessories,152.64,1
+2100,2026-11-22,Europe,Accessories,846.51,5
+2101,2026-11-23,North America,Accessories,418.19,2
+2102,2026-11-23,Europe,Electronics,642.67,3
+2103,2026-11-23,North America,Home,1048.7,5
+2104,2026-11-23,Europe,Home,733.88,5
+2105,2026-11-23,Asia Pacific,Accessories,371.19,3
+2106,2026-11-23,Asia Pacific,Apparel,124.94,2
+2107,2026-11-23,Asia Pacific,Home,1039.39,5
+2108,2026-11-23,Latin America,Home,479.46,3
+2109,2026-11-23,Europe,Home,273.98,3
+2110,2026-11-23,Latin America,Electronics,178.99,1
+2111,2026-11-23,North America,Apparel,181.43,2
+2112,2026-11-23,Asia Pacific,Apparel,190.75,5
+2113,2026-11-24,Latin America,Home,203.59,3
+2114,2026-11-24,Asia Pacific,Electronics,141.63,1
+2115,2026-11-24,Latin America,Accessories,162.26,4
+2116,2026-11-24,North America,Home,396.49,2
+2117,2026-11-24,Europe,Electronics,286.92,1
+2118,2026-11-24,North America,Apparel,74.8,1
+2119,2026-11-24,Latin America,Apparel,192.34,3
+2120,2026-11-24,Europe,Apparel,47.97,1
+2121,2026-11-24,Europe,Apparel,64.76,1
+2122,2026-11-24,Asia Pacific,Accessories,91.78,1
+2123,2026-11-24,Europe,Apparel,95.11,1
+2124,2026-11-24,Europe,Accessories,404.57,5
+2125,2026-11-25,Asia Pacific,Apparel,501.44,4
+2126,2026-11-25,Asia Pacific,Accessories,247.32,3
+2127,2026-11-25,Europe,Apparel,517.23,4
+2128,2026-11-25,Latin America,Accessories,53.23,1
+2129,2026-11-25,Latin America,Accessories,354.78,5
+2130,2026-11-25,Latin America,Home,59.35,1
+2131,2026-11-25,Asia Pacific,Accessories,307.62,3
+2132,2026-11-25,Europe,Accessories,520.71,5
+2133,2026-11-25,Latin America,Electronics,403.49,2
+2134,2026-11-25,Latin America,Home,108.61,2
+2135,2026-11-25,Europe,Accessories,258.25,2
+2136,2026-11-25,North America,Apparel,122.04,1
+2137,2026-11-26,Europe,Home,791.72,5
+2138,2026-11-26,Asia Pacific,Apparel,191.49,4
+2139,2026-11-26,Europe,Accessories,605.8,4
+2140,2026-11-26,North America,Electronics,1427.37,5
+2141,2026-11-26,Europe,Home,164.76,2
+2142,2026-11-26,Latin America,Apparel,166.88,4
+2143,2026-11-26,North America,Electronics,1296.35,3
+2144,2026-11-26,Europe,Home,708.23,5
+2145,2026-11-26,Asia Pacific,Home,155.44,1
+2146,2026-11-26,Asia Pacific,Electronics,760.55,4
+2147,2026-11-26,North America,Electronics,1311.75,4
+2148,2026-11-26,Asia Pacific,Accessories,573.22,5
+2149,2026-11-27,North America,Electronics,1729.19,4
+2150,2026-11-27,Asia Pacific,Accessories,91.22,1
+2151,2026-11-27,Latin America,Apparel,219.51,3
+2152,2026-11-27,North America,Home,493.96,2
+2153,2026-11-27,North America,Accessories,633.45,3
+2154,2026-11-27,Asia Pacific,Accessories,320.32,3
+2155,2026-11-27,North America,Home,1138.85,4
+2156,2026-11-27,Latin America,Apparel,206.97,5
+2157,2026-11-27,Latin America,Accessories,62.91,1
+2158,2026-11-27,North America,Apparel,355.69,5
+2159,2026-11-27,Latin America,Accessories,64.53,1
+2160,2026-11-27,Latin America,Home,602.12,4
